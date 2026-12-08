@@ -1,28 +1,68 @@
 {
- "date": "2026-12-07",
- "day_label": "Pondelok 07.12.2026",
- "generated_at": "11:30",
+ "date": "2026-12-08",
+ "day_label": "Utorok 08.12.2026",
+ "generated_at": "10:45",
  "method": "AI (Groq)",
  "dishes": [
   {
    "restaurant": "MINT",
-   "name": "kuracia (jazmínová ryža, smotana, koriander, drvené kešu)",
-   "weight": "380 g | 150 g",
+   "name": "bravčová panenka sous-vide (portobello ragú, paštrnák, zemiaková slama,, crème fraîche, nakladaná šalotka,, varená horčica, pažítka)",
+   "weight": "400 g | 150 g",
    "category": "",
-   "price": "12.20 €",
-   "protein_g": 38,
-   "kcal": 560,
-   "reason": "Chicken + rice, creamy sauce"
+   "price": "13.50 €",
+   "protein_g": 45,
+   "kcal": 620,
+   "reason": "400g pork + sides, high protein, moderate fat"
   },
   {
-   "restaurant": "KOLKOVNA",
-   "name": "Kuracie supreme so zemiakovým pyré a listovým šalátom 160 g",
-   "weight": "160 g",
-   "category": "Jedlo dňa č.1",
+   "restaurant": "SESTKA",
+   "name": "3. Vykostené kur.stehná podávané na penne s lesnými hubami, čerstvým špenátom a parmezánom 1,3,7 3. Chicken boneless legs served on penne with wild mushroom sauce, fresh spinach leaves and parmesan 1,3,7",
+   "weight": "350 g",
+   "category": "",
+   "price": "8 eur",
+   "protein_g": 40,
+   "kcal": 720,
+   "reason": "boneless chicken 350g with pasta and sauce"
+  },
+  {
+   "restaurant": "MESTIANSKY PIVOVAR",
+   "name": "Vykostené kuracie stehno z grilu, ryža, miešaný šalát",
+   "weight": "180 g",
+   "category": "Utorok",
+   "price": "10.90 €",
+   "protein_g": 38,
+   "kcal": 560,
+   "reason": "grilled chicken thigh 180g with rice"
+  },
+  {
+   "restaurant": "SESTKA",
+   "name": "1. Gril. kur.prsia so šunkou, oštiepkom a restovanými šampiňónmi, parená zelenina, 1/2 ryža, 1/2 peč.zemiaky 7 1. Grilled chicken breast with ham, smoked cheese and roasted mushrooms, steamed vegetable, 1/2 rice, 1/2 baked potatoes 7",
+   "weight": "140 g / 200 g",
+   "category": "",
+   "price": "8 eur",
+   "protein_g": 36,
+   "kcal": 620,
+   "reason": "grilled chicken breast 140g + sides 200g"
+  },
+  {
+   "restaurant": "UMAMI",
+   "name": "Kuracie na spôsob satay s jasmínovou ryžou a arašidovou omáčkou",
+   "weight": "150/200 g",
+   "category": "MENU - hlavné jedlá a šaláty s polievkou",
+   "price": "8.40 €",
+   "protein_g": 35,
+   "kcal": 620,
+   "reason": "satay chicken 150g + jasmine rice 200g"
+  },
+  {
+   "restaurant": "NOSTALGIA",
+   "name": "I. Vyprážané kuracie prsia ,, Cordon Bleu “ plnené šunkou a syrom, opekané zemiaky, coleslaw 140/200g + polievka",
+   "weight": "140/200g",
+   "category": "Hlavné jedlo",
    "price": "",
    "protein_g": 35,
-   "kcal": 420,
-   "reason": "Chicken supreme with mash"
+   "kcal": 680,
+   "reason": "chicken cordon bleu 140g + fries 200g"
   },
   {
    "restaurant": "NOSTALGIA",
@@ -31,38 +71,68 @@
    "category": "Hlavné jedlo",
    "price": "",
    "protein_g": 34,
-   "kcal": 680,
-   "reason": "Roasted duck leg, cabbage, potato pancakes"
+   "kcal": 720,
+   "reason": "roasted duck leg 240g + two potato pancakes"
   },
   {
    "restaurant": "NOSTALGIA",
-   "name": "I. Chrumkavé kuracie stripsy obalené v kukuričných lupienkoch, pečené zemiaky, medovo – horčicový dip 140/200g + polievka",
+   "name": "II. Bravčový paprikáš, domáce maslové halušky 140/200g + polievka",
    "weight": "140/200g",
    "category": "Hlavné jedlo",
    "price": "",
    "protein_g": 32,
-   "kcal": 620,
-   "reason": "Breaded chicken strips, baked potatoes"
+   "kcal": 610,
+   "reason": "pork paprikash 140g + dumplings 200g"
   },
   {
-   "restaurant": "OTTO",
-   "name": "Kuracie prsia",
+   "restaurant": "APOLKA",
+   "name": "Grilovaná bravčová panenka, syrové špecle, orechy",
    "weight": "",
-   "category": "",
+   "category": "Hlavné Jedlo",
    "price": "",
-   "protein_g": 30,
-   "kcal": 210,
-   "reason": "Chicken breast, plain"
+   "protein_g": 32,
+   "kcal": 680,
+   "reason": "grilled pork tenderloin with cheese spaetzle, nuts"
   },
   {
-   "restaurant": "WERK",
-   "name": "stroganov z bravčovej panenky, tarhoňa, hliva, kyslé uhorky",
-   "weight": "350 g",
-   "category": "",
+   "restaurant": "FOOD GARDEN",
+   "name": "Kuracie prsia v bylinkovom cestíčku, čerstvá zelenina",
+   "weight": "130g",
+   "category": "Denné menu",
+   "price": "8.60€",
+   "protein_g": 30,
+   "kcal": 380,
+   "reason": "herb‑breaded chicken 130g with veg"
+  },
+  {
+   "restaurant": "FOOD GARDEN",
+   "name": "Kuracie prsia v bylinkovom cestíčku, ryža",
+   "weight": "130g",
+   "category": "Denné menu",
+   "price": "8.60€",
+   "protein_g": 30,
+   "kcal": 460,
+   "reason": "herb‑breaded chicken 130g with rice"
+  },
+  {
+   "restaurant": "KOLKOVNA",
+   "name": "Kačacie stehno s červenou kapustou a domácou knedľou 250 g",
+   "weight": "250 g",
+   "category": "Jedlo dňa č.3",
    "price": "",
    "protein_g": 30,
    "kcal": 540,
-   "reason": "Pork tenderloin stroganoff with tarhoña"
+   "reason": "duck leg 250g with dumpling, rich fat"
+  },
+  {
+   "restaurant": "UMAMI",
+   "name": "Ponuka týždňa (R): BBQ Pulled pork s baby zemiakmi a coleslawom ((Dostupný len na rozvoz))",
+   "weight": "150/200 g",
+   "category": "MENU - hlavné jedlá a šaláty s polievkou",
+   "price": "8.90 €",
+   "protein_g": 30,
+   "kcal": 560,
+   "reason": "BBQ pulled pork 150g + baby potatoes 200g"
   },
   {
    "restaurant": "NOSTALGIA",
@@ -71,218 +141,208 @@
    "category": "Hlavné jedlo",
    "price": "",
    "protein_g": 30,
-   "kcal": 610,
-   "reason": "Breaded chicken/pork schnitzel, potato salad"
-  },
-  {
-   "restaurant": "SESTKA",
-   "name": "1. Kur. Černohorský rezeň v zemiakovom cestíčku so syrom, pečené zemiaky, tatárska omáčka 1,3,7,10 1. Fried chicken breast in potato dough with grated cheese, baked potatoes, tartar sauce 1,3,7,10",
-   "weight": "140 g / 200 g",
-   "category": "",
-   "price": "8 eur",
-   "protein_g": 30,
    "kcal": 620,
-   "reason": "Chicken schnitzel in potato crust, baked potatoes"
-  },
-  {
-   "restaurant": "NOSTALGIA",
-   "name": "II. Štefánska sekaná s vajcom, zemiaková kaša, sterilizovaná uhorka 140/200g + polievka",
-   "weight": "140/200g",
-   "category": "Hlavné jedlo",
-   "price": "",
-   "protein_g": 28,
-   "kcal": 540,
-   "reason": "Meatloaf with egg, mash"
+   "reason": "fried cutlet 140g + potato salad 250g"
   },
   {
    "restaurant": "KOLKOVNA",
-   "name": "Kačacie stehno s červenou kapustou a domácou knedľou 250 g",
-   "weight": "250 g",
-   "category": "Jedlo dňa č.3",
+   "name": "Černohorský rezeň s tlačenými zemiakmi a tatárskou omáčkou 150 g",
+   "weight": "150 g",
+   "category": "Jedlo dňa č.1",
    "price": "",
    "protein_g": 28,
-   "kcal": 620,
-   "reason": "Duck leg, cabbage, dumpling"
-  },
-  {
-   "restaurant": "ST.GERMAIN",
-   "name": "St.Germain Pastrami sendvič",
-   "weight": "300 g",
-   "category": "",
-   "price": "14,49 €",
-   "protein_g": 28,
-   "kcal": 620,
-   "reason": "Pastrami sandwich with bread"
+   "kcal": 350,
+   "reason": "pork schnitzel 150g, lean cut"
   },
   {
    "restaurant": "FOOD GARDEN",
-   "name": "Bravčové ragú na čierom pive, tarhoňa",
-   "weight": "150g",
+   "name": "Morčacia pečienka na rasci a cibuľke, ryža, kyslá uhorka",
+   "weight": "170g",
    "category": "Denné menu",
    "price": "8.40€",
-   "protein_g": 27,
+   "protein_g": 28,
    "kcal": 460,
-   "reason": "Pork ragú in beer, tarhoña"
+   "reason": "turkey breast 170g with rice and pickles"
   },
   {
    "restaurant": "SESTKA",
-   "name": "2. Bravč. soté s julienne zeleninou, cukinou a šampiňónmi, 1/2 ryža, 1/2 peč.zemiaky, paradajkový šalát 1 2. Pork sauté with julienne vegetable, zuchchini and mushrooms, 1/2 rice, 1/2 baked potatoes, tomato salad 1",
+   "name": "2. Domáce fašírky so zemiakovým pyré, uhorkový šalát 1,3,7 2. Fried homemade meat balls, mashed potatoes, cucumber salad 1,3,7",
    "weight": "140 g / 200 g",
    "category": "",
    "price": "8 eur",
-   "protein_g": 26,
-   "kcal": 560,
-   "reason": "Pork sauté with veg, half rice, half potatoes"
+   "protein_g": 28,
+   "kcal": 540,
+   "reason": "homemade meatballs 140g + mash 200g"
   },
   {
-   "restaurant": "FOOD GARDEN",
-   "name": "Kuracia ragú Mexiko (fazuľa, kukurica, chilli), jazmínová ryža",
-   "weight": "150g",
-   "category": "Denné menu",
-   "price": "8.60€",
+   "restaurant": "ST.GERMAIN",
+   "name": "Lososový Croque Monsieur 280 g",
+   "weight": "280 g",
+   "category": "",
+   "price": "11,49 €",
    "protein_g": 25,
+   "kcal": 540,
+   "reason": "salmon croque monsieur 280g, cheese, ham"
+  },
+  {
+   "restaurant": "UMAMI",
+   "name": "Šalát s grilovanými kuracími prsiami a pestom 🥗🍖🥓 (cherry paradajky, vajíčko, slanina, parmezán a pesto majonéza)",
+   "weight": "",
+   "category": "Šaláty samostatne",
+   "price": "8.40 €",
+   "protein_g": 22,
    "kcal": 420,
-   "reason": "Chicken ragú with rice"
+   "reason": "chicken salad with bacon, egg, pesto mayo"
   },
   {
    "restaurant": "MESTIANSKY PIVOVAR",
-   "name": "Pečené pliecko, červená kapusta, domáca parená knedľa",
-   "weight": "180 g",
-   "category": "Pondelok",
-   "price": "10.90 €",
-   "protein_g": 25,
-   "kcal": 460,
-   "reason": "Roasted pork shoulder, cabbage, dumpling"
+   "name": "Knedličky s údeným mäsom, kapusta, smotana, slanina, cibuľka",
+   "weight": "320 g",
+   "category": "Utorok",
+   "price": "10.50 €",
+   "protein_g": 22,
+   "kcal": 480,
+   "reason": "dumplings with smoked meat, bacon, cabbage"
   },
   {
    "restaurant": "FOOD GARDEN",
-   "name": "Kuracia ragú Mexiko (fazuľa, kukurica, chilli), dusená zelenina",
+   "name": "Bravčový wrap so zeleninou, steakové hranolky, dresing",
    "weight": "150g",
    "category": "Denné menu",
-   "price": "8.60€",
-   "protein_g": 24,
-   "kcal": 380,
-   "reason": "Chicken ragú with veg"
-  },
-  {
-   "restaurant": "KOLKOVNA",
-   "name": "Bravčové rizoto so syrom a kyslou uhorkou 150 g",
-   "weight": "150 g",
-   "category": "Jedlo dňa č.2",
-   "price": "",
-   "protein_g": 22,
-   "kcal": 380,
-   "reason": "Pork risotto with cheese"
-  },
-  {
-   "restaurant": "SESTKA",
-   "name": "3. Restované kuracie pečienky na cibuľke, dusená ryža, kyslá uhorka 3. Roasted chicken livers with onion, steamed rice, pickled cucumber",
-   "weight": "140 g / 200 g",
-   "category": "",
-   "price": "8 eur",
-   "protein_g": 22,
-   "kcal": 460,
-   "reason": "Chicken livers, rice, pickles"
-  },
-  {
-   "restaurant": "ST.GERMAIN",
-   "name": "Rozpečený kozí syr",
-   "weight": "270 g",
-   "category": "",
-   "price": "10,89 €",
+   "price": "8.40€",
    "protein_g": 22,
    "kcal": 540,
-   "reason": "Baked goat cheese with crust"
-  },
-  {
-   "restaurant": "FOOD GARDEN",
-   "name": "Pečená biela jaternica, dusená kyslá kapusta, varené zemiaky",
-   "weight": "200g",
-   "category": "Denné menu",
-   "price": "8.40€",
-   "protein_g": 20,
-   "kcal": 380,
-   "reason": "White sausage, sauerkraut, potatoes"
+   "reason": "pork wrap 150g with steak fries, sauce"
   },
   {
    "restaurant": "NOSTALGIA",
-   "name": "III. Indické cícerové kari s kokosovým mliekom, baby špenát, jazmínová ryža, koriander 200/200g + polievka",
-   "weight": "200/200g",
+   "name": "III. Macaroni s quattro formaggi omáčkou a orechovou posýpkou, rukola 400g + polievka",
+   "weight": "400g",
    "category": "Hlavné jedlo",
    "price": "",
+   "protein_g": 20,
+   "kcal": 560,
+   "reason": "macaroni 400g with cheese sauce, nuts"
+  },
+  {
+   "restaurant": "ST.GERMAIN",
+   "name": "Cézar wrap",
+   "weight": "350 g",
+   "category": "",
+   "price": "11,49 €",
    "protein_g": 18,
    "kcal": 460,
-   "reason": "Chickpea curry with rice"
+   "reason": "Caesar wrap with chicken, dressing"
   },
   {
-   "restaurant": "WERK",
-   "name": "zeleninové cassoulet s bielou fazuľou, zemiakové pyré, údený tempeh",
-   "weight": "300 g",
-   "category": "MEALS",
-   "price": "",
-   "protein_g": 15,
-   "kcal": 350,
-   "reason": "Bean cassoulet with tempeh"
+   "restaurant": "UMAMI",
+   "name": "Špenátové lasagne so šopským šalátom",
+   "weight": "350 g",
+   "category": "MENU - hlavné jedlá a šaláty s polievkou",
+   "price": "8.40 €",
+   "protein_g": 18,
+   "kcal": 480,
+   "reason": "spinach lasagna 350g with side salad"
   },
   {
-   "restaurant": "MESTIANSKY PIVOVAR",
-   "name": "Vyprážaný syr, hranolky, tatárska omáčka",
-   "weight": "100 g",
-   "category": "Pondelok",
-   "price": "10.50 €",
+   "restaurant": "UMAMI",
+   "name": "Šalát s pečenou tekvicou a feta syrom 🎃🍁🥗 (pečená tekvica, chrumkavý cícer, feta syr, tekvicové semiačka, listový šalát, horčicový dresing)",
+   "weight": "350 g",
+   "category": "Šaláty samostatne",
+   "price": "8.40 €",
+   "protein_g": 14,
+   "kcal": 380,
+   "reason": "roasted pumpkin salad with feta, chickpeas"
+  },
+  {
+   "restaurant": "MINT",
+   "name": "pizzetta (paradajková omáčka, cesnak, čili, grana padano syr)",
+   "weight": "350 g",
+   "category": "",
+   "price": "9.90 €",
    "protein_g": 14,
    "kcal": 420,
-   "reason": "Fried cheese, fries, tartar sauce"
+   "reason": "pizzetta with cheese, thin crust"
   },
   {
    "restaurant": "FOOD GARDEN",
-   "name": "Hubové rizoto, strúhaný syr, kyslá uhorka",
+   "name": "Špenátové halušky, omáčka so syra Bambino, pražená cibuľka",
    "weight": "300g",
    "category": "Denné menu",
    "price": "8.00€",
    "protein_g": 14,
-   "kcal": 460,
-   "reason": "Mushroom risotto with cheese"
+   "kcal": 420,
+   "reason": "spinach dumplings 300g with cheese sauce"
+  },
+  {
+   "restaurant": "UMAMI",
+   "name": "Šalát s kozím syrom 2.0 (grilovaná cvikla, karamelizované vlašské orechy, horčicový dressing, krémové balsamico, med)",
+   "weight": "",
+   "category": "Šaláty samostatne",
+   "price": "8.40 €",
+   "protein_g": 12,
+   "kcal": 340,
+   "reason": "goat cheese salad, nuts, vinaigrette"
   },
   {
    "restaurant": "MINT",
-   "name": "linguine zucca (tekvicové pyré, konfitovaný cesnak, crème fraîche,, provolone, chrumkavý gaštan)",
-   "weight": "380 g",
+   "name": "zemiakové gnocchi s pečenou paprikou (bazalkové pesto, tymian, makadamové orechy,, trhaná mozzarella, rukola)",
+   "weight": "390 g",
    "category": "",
-   "price": "11.40 €",
+   "price": "11.90 €",
    "protein_g": 12,
    "kcal": 480,
-   "reason": "Pasta with pumpkin, cheese, nuts"
+   "reason": "gnocchi with cheese and nuts, carbs dominate"
+  },
+  {
+   "restaurant": "OTTO",
+   "name": "Burrito",
+   "weight": "",
+   "category": "",
+   "price": "",
+   "protein_g": 12,
+   "kcal": 480,
+   "reason": "burrito, beans, rice, cheese, moderate protein"
   },
   {
    "restaurant": "SESTKA",
-   "name": "Fazuľová s klobáskou 1 | Thick bean soup with sausage 1 Karfiolová s hráškom, zemiakmi a vňaťkou 1 | Cauliflower soup with green peas, potatoes and fresh parsley 1",
+   "name": "Hrachová s klobáskou 1 | Thick peas soup with sausage 1 Zemiaková na sladko - kyslo 1,7 | Sweet sour potato soup 1,7",
    "weight": "400 ml",
    "category": "",
    "price": "2,50 eur",
    "protein_g": 10,
-   "kcal": 200,
-   "reason": "Bean soup with sausage"
+   "kcal": 300,
+   "reason": "pea soup 400ml, light broth"
+  },
+  {
+   "restaurant": "KOLKOVNA",
+   "name": "Cuketové placky s varenými zemiakmi, smotanovo cesnakový dresing",
+   "weight": "",
+   "category": "Jedlo dňa č.2",
+   "price": "",
+   "protein_g": 8,
+   "kcal": 260,
+   "reason": "zucchini fritters + potatoes, low meat"
   },
   {
    "restaurant": "OTTO",
-   "name": "Pappardelle",
+   "name": "Zeleninové curry",
    "weight": "",
    "category": "",
    "price": "",
    "protein_g": 8,
-   "kcal": 340,
-   "reason": "Pappardelle pasta with sauce"
+   "kcal": 350,
+   "reason": "vegetable curry, minimal meat"
   },
   {
    "restaurant": "OTTO",
-   "name": "Kelová so zemiakmi",
+   "name": "Zeleninová s haluškami",
    "weight": "",
    "category": "",
    "price": "",
-   "protein_g": 5,
-   "kcal": 150,
-   "reason": "Kale with potatoes"
+   "protein_g": 6,
+   "kcal": 210,
+   "reason": "vegetable soup with dumplings, light"
   },
   {
    "restaurant": "SESTKA",
@@ -292,15 +352,13 @@
    "price": "8,50 eur",
    "protein_g": 0,
    "kcal": 0,
-   "reason": "Menu price only"
+   "reason": "price only, no dish data"
   }
  ],
  "warnings": [
-  "PICKNICK: no dishes found for Pondelok",
+  "PICKNICK: no dishes found for Utorok",
   "couldn't read FAJNE JEDLO today (ValueError)",
   "couldn't read DOCK7 today (ValueError)",
-  "APOLKA: today's day is not in the menu PDF",
-  "UMAMI: site says 'Ponuka pre 7.12.2026', expected 07.12.2026",
   "couldn't read LUCA today (HTTPError)"
  ]
 }
