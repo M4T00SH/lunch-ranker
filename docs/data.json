@@ -1,7 +1,7 @@
 {
  "date": "2026-12-08",
  "day_label": "Utorok 08.12.2026",
- "generated_at": "10:45",
+ "generated_at": "11:30",
  "method": "AI (Groq)",
  "dishes": [
   {
@@ -15,16 +15,6 @@
    "reason": "400g pork + sides, high protein, moderate fat"
   },
   {
-   "restaurant": "SESTKA",
-   "name": "3. Vykostené kur.stehná podávané na penne s lesnými hubami, čerstvým špenátom a parmezánom 1,3,7 3. Chicken boneless legs served on penne with wild mushroom sauce, fresh spinach leaves and parmesan 1,3,7",
-   "weight": "350 g",
-   "category": "",
-   "price": "8 eur",
-   "protein_g": 40,
-   "kcal": 720,
-   "reason": "boneless chicken 350g with pasta and sauce"
-  },
-  {
    "restaurant": "MESTIANSKY PIVOVAR",
    "name": "Vykostené kuracie stehno z grilu, ryža, miešaný šalát",
    "weight": "180 g",
@@ -32,17 +22,27 @@
    "price": "10.90 €",
    "protein_g": 38,
    "kcal": 560,
-   "reason": "grilled chicken thigh 180g with rice"
+   "reason": "180g grilled chicken thigh, rice, salad"
+  },
+  {
+   "restaurant": "NOSTALGIA",
+   "name": "V. Pečené kačacie stehno, dusená červená kapusta, 2ks zemiakové lokše 240/120/120 + polievka",
+   "weight": "",
+   "category": "Hlavné jedlo",
+   "price": "",
+   "protein_g": 38,
+   "kcal": 720,
+   "reason": "240g duck, 120g cabbage, 120g lokše, soup"
   },
   {
    "restaurant": "SESTKA",
-   "name": "1. Gril. kur.prsia so šunkou, oštiepkom a restovanými šampiňónmi, parená zelenina, 1/2 ryža, 1/2 peč.zemiaky 7 1. Grilled chicken breast with ham, smoked cheese and roasted mushrooms, steamed vegetable, 1/2 rice, 1/2 baked potatoes 7",
-   "weight": "140 g / 200 g",
+   "name": "3. Vykostené kur.stehná podávané na penne s lesnými hubami, čerstvým špenátom a parmezánom 1,3,7 3. Chicken boneless legs served on penne with wild mushroom sauce, fresh spinach leaves and parmesan 1,3,7",
+   "weight": "350 g",
    "category": "",
    "price": "8 eur",
    "protein_g": 36,
-   "kcal": 620,
-   "reason": "grilled chicken breast 140g + sides 200g"
+   "kcal": 680,
+   "reason": "350g chicken leg, penne, mushroom sauce"
   },
   {
    "restaurant": "UMAMI",
@@ -52,7 +52,7 @@
    "price": "8.40 €",
    "protein_g": 35,
    "kcal": 620,
-   "reason": "satay chicken 150g + jasmine rice 200g"
+   "reason": "150g chicken satay, 200g jasmine rice, sauce"
   },
   {
    "restaurant": "NOSTALGIA",
@@ -62,17 +62,17 @@
    "price": "",
    "protein_g": 35,
    "kcal": 680,
-   "reason": "chicken cordon bleu 140g + fries 200g"
+   "reason": "140g chicken cordon bleu, 200g fries, soup"
   },
   {
-   "restaurant": "NOSTALGIA",
-   "name": "V. Pečené kačacie stehno, dusená červená kapusta, 2ks zemiakové lokše 240/120/120 + polievka",
-   "weight": "",
-   "category": "Hlavné jedlo",
-   "price": "",
+   "restaurant": "SESTKA",
+   "name": "1. Gril. kur.prsia so šunkou, oštiepkom a restovanými šampiňónmi, parená zelenina, 1/2 ryža, 1/2 peč.zemiaky 7 1. Grilled chicken breast with ham, smoked cheese and roasted mushrooms, steamed vegetable, 1/2 rice, 1/2 baked potatoes 7",
+   "weight": "140 g / 200 g",
+   "category": "",
+   "price": "8 eur",
    "protein_g": 34,
-   "kcal": 720,
-   "reason": "roasted duck leg 240g + two potato pancakes"
+   "kcal": 560,
+   "reason": "140g chicken, 200g sides, mixed veg"
   },
   {
    "restaurant": "NOSTALGIA",
@@ -82,7 +82,7 @@
    "price": "",
    "protein_g": 32,
    "kcal": 610,
-   "reason": "pork paprikash 140g + dumplings 200g"
+   "reason": "140g pork paprikash, 200g dumplings, soup"
   },
   {
    "restaurant": "APOLKA",
@@ -91,8 +91,8 @@
    "category": "Hlavné Jedlo",
    "price": "",
    "protein_g": 32,
-   "kcal": 680,
-   "reason": "grilled pork tenderloin with cheese spaetzle, nuts"
+   "kcal": 620,
+   "reason": "pork tenderloin, cheese spaetzle, nuts"
   },
   {
    "restaurant": "FOOD GARDEN",
@@ -102,7 +102,7 @@
    "price": "8.60€",
    "protein_g": 30,
    "kcal": 380,
-   "reason": "herb‑breaded chicken 130g with veg"
+   "reason": "130g chicken, fresh veg side"
   },
   {
    "restaurant": "FOOD GARDEN",
@@ -112,7 +112,7 @@
    "price": "8.60€",
    "protein_g": 30,
    "kcal": 460,
-   "reason": "herb‑breaded chicken 130g with rice"
+   "reason": "130g herb‑breaded chicken, rice"
   },
   {
    "restaurant": "KOLKOVNA",
@@ -122,7 +122,17 @@
    "price": "",
    "protein_g": 30,
    "kcal": 540,
-   "reason": "duck leg 250g with dumpling, rich fat"
+   "reason": "250g duck leg, cabbage, dumpling"
+  },
+  {
+   "restaurant": "NOSTALGIA",
+   "name": "IV. Vyprážaný kurací / bravčový rezeň, viedenský zemiakový šalát 140/250 + polievka",
+   "weight": "",
+   "category": "Hlavné jedlo",
+   "price": "",
+   "protein_g": 30,
+   "kcal": 560,
+   "reason": "140g fried cutlet, 250g potato salad, soup"
   },
   {
    "restaurant": "UMAMI",
@@ -132,17 +142,7 @@
    "price": "8.90 €",
    "protein_g": 30,
    "kcal": 560,
-   "reason": "BBQ pulled pork 150g + baby potatoes 200g"
-  },
-  {
-   "restaurant": "NOSTALGIA",
-   "name": "IV. Vyprážaný kurací / bravčový rezeň, viedenský zemiakový šalát 140/250 + polievka",
-   "weight": "",
-   "category": "Hlavné jedlo",
-   "price": "",
-   "protein_g": 30,
-   "kcal": 620,
-   "reason": "fried cutlet 140g + potato salad 250g"
+   "reason": "pulled pork, baby potatoes, coleslaw"
   },
   {
    "restaurant": "KOLKOVNA",
@@ -152,7 +152,7 @@
    "price": "",
    "protein_g": 28,
    "kcal": 350,
-   "reason": "pork schnitzel 150g, lean cut"
+   "reason": "150g pork schnitzel, potatoes, sauce"
   },
   {
    "restaurant": "FOOD GARDEN",
@@ -162,7 +162,17 @@
    "price": "8.40€",
    "protein_g": 28,
    "kcal": 460,
-   "reason": "turkey breast 170g with rice and pickles"
+   "reason": "170g turkey breast, rice, pickles"
+  },
+  {
+   "restaurant": "ST.GERMAIN",
+   "name": "Lososový Croque Monsieur 280 g",
+   "weight": "280 g",
+   "category": "",
+   "price": "11,49 €",
+   "protein_g": 28,
+   "kcal": 540,
+   "reason": "280g salmon croque, cheese, bread"
   },
   {
    "restaurant": "SESTKA",
@@ -172,17 +182,27 @@
    "price": "8 eur",
    "protein_g": 28,
    "kcal": 540,
-   "reason": "homemade meatballs 140g + mash 200g"
+   "reason": "140g meatballs, 200g mash, salad"
   },
   {
-   "restaurant": "ST.GERMAIN",
-   "name": "Lososový Croque Monsieur 280 g",
-   "weight": "280 g",
-   "category": "",
-   "price": "11,49 €",
+   "restaurant": "FOOD GARDEN",
+   "name": "Bravčový wrap so zeleninou, steakové hranolky, dresing",
+   "weight": "150g",
+   "category": "Denné menu",
+   "price": "8.40€",
    "protein_g": 25,
    "kcal": 540,
-   "reason": "salmon croque monsieur 280g, cheese, ham"
+   "reason": "150g pork wrap, steak fries, dressing"
+  },
+  {
+   "restaurant": "MESTIANSKY PIVOVAR",
+   "name": "Knedličky s údeným mäsom, kapusta, smotana, slanina, cibuľka",
+   "weight": "320 g",
+   "category": "Utorok",
+   "price": "10.50 €",
+   "protein_g": 25,
+   "kcal": 620,
+   "reason": "320g dumplings with smoked meat, cabbage, bacon"
   },
   {
    "restaurant": "UMAMI",
@@ -192,27 +212,17 @@
    "price": "8.40 €",
    "protein_g": 22,
    "kcal": 420,
-   "reason": "chicken salad with bacon, egg, pesto mayo"
+   "reason": "salad with chicken, bacon, egg, pesto mayo"
   },
   {
-   "restaurant": "MESTIANSKY PIVOVAR",
-   "name": "Knedličky s údeným mäsom, kapusta, smotana, slanina, cibuľka",
-   "weight": "320 g",
-   "category": "Utorok",
-   "price": "10.50 €",
+   "restaurant": "ST.GERMAIN",
+   "name": "Cézar wrap",
+   "weight": "350 g",
+   "category": "",
+   "price": "11,49 €",
    "protein_g": 22,
-   "kcal": 480,
-   "reason": "dumplings with smoked meat, bacon, cabbage"
-  },
-  {
-   "restaurant": "FOOD GARDEN",
-   "name": "Bravčový wrap so zeleninou, steakové hranolky, dresing",
-   "weight": "150g",
-   "category": "Denné menu",
-   "price": "8.40€",
-   "protein_g": 22,
-   "kcal": 540,
-   "reason": "pork wrap 150g with steak fries, sauce"
+   "kcal": 460,
+   "reason": "350g Caesar wrap with chicken, dressing"
   },
   {
    "restaurant": "NOSTALGIA",
@@ -221,18 +231,18 @@
    "category": "Hlavné jedlo",
    "price": "",
    "protein_g": 20,
-   "kcal": 560,
-   "reason": "macaroni 400g with cheese sauce, nuts"
+   "kcal": 720,
+   "reason": "400g mac & cheese, nuts, salad, soup"
   },
   {
-   "restaurant": "ST.GERMAIN",
-   "name": "Cézar wrap",
+   "restaurant": "MINT",
+   "name": "pizzetta (paradajková omáčka, cesnak, čili, grana padano syr)",
    "weight": "350 g",
    "category": "",
-   "price": "11,49 €",
+   "price": "9.90 €",
    "protein_g": 18,
-   "kcal": 460,
-   "reason": "Caesar wrap with chicken, dressing"
+   "kcal": 420,
+   "reason": "pizza base, cheese, light sauce"
   },
   {
    "restaurant": "UMAMI",
@@ -242,7 +252,7 @@
    "price": "8.40 €",
    "protein_g": 18,
    "kcal": 480,
-   "reason": "spinach lasagna 350g with side salad"
+   "reason": "spinach lasagna, side salad"
   },
   {
    "restaurant": "UMAMI",
@@ -252,17 +262,7 @@
    "price": "8.40 €",
    "protein_g": 14,
    "kcal": 380,
-   "reason": "roasted pumpkin salad with feta, chickpeas"
-  },
-  {
-   "restaurant": "MINT",
-   "name": "pizzetta (paradajková omáčka, cesnak, čili, grana padano syr)",
-   "weight": "350 g",
-   "category": "",
-   "price": "9.90 €",
-   "protein_g": 14,
-   "kcal": 420,
-   "reason": "pizzetta with cheese, thin crust"
+   "reason": "pumpkin‑chickpea salad with feta"
   },
   {
    "restaurant": "FOOD GARDEN",
@@ -272,7 +272,7 @@
    "price": "8.00€",
    "protein_g": 14,
    "kcal": 420,
-   "reason": "spinach dumplings 300g with cheese sauce"
+   "reason": "300g spinach dumplings, cheese sauce, onion"
   },
   {
    "restaurant": "UMAMI",
@@ -281,8 +281,18 @@
    "category": "Šaláty samostatne",
    "price": "8.40 €",
    "protein_g": 12,
-   "kcal": 340,
-   "reason": "goat cheese salad, nuts, vinaigrette"
+   "kcal": 300,
+   "reason": "goat cheese beet salad with nuts"
+  },
+  {
+   "restaurant": "OTTO",
+   "name": "Burrito",
+   "weight": "",
+   "category": "",
+   "price": "",
+   "protein_g": 12,
+   "kcal": 420,
+   "reason": "burrito beans, rice, veg, cheese"
   },
   {
    "restaurant": "MINT",
@@ -292,17 +302,7 @@
    "price": "11.90 €",
    "protein_g": 12,
    "kcal": 480,
-   "reason": "gnocchi with cheese and nuts, carbs dominate"
-  },
-  {
-   "restaurant": "OTTO",
-   "name": "Burrito",
-   "weight": "",
-   "category": "",
-   "price": "",
-   "protein_g": 12,
-   "kcal": 480,
-   "reason": "burrito, beans, rice, cheese, moderate protein"
+   "reason": "gnocchi carbs, modest cheese, nuts"
   },
   {
    "restaurant": "SESTKA",
@@ -312,7 +312,7 @@
    "price": "2,50 eur",
    "protein_g": 10,
    "kcal": 300,
-   "reason": "pea soup 400ml, light broth"
+   "reason": "400ml pea soup, sweet‑sour potatoes"
   },
   {
    "restaurant": "KOLKOVNA",
@@ -322,7 +322,7 @@
    "price": "",
    "protein_g": 8,
    "kcal": 260,
-   "reason": "zucchini fritters + potatoes, low meat"
+   "reason": "zucchini cakes, boiled potatoes, creamy dressing"
   },
   {
    "restaurant": "OTTO",
@@ -332,7 +332,7 @@
    "price": "",
    "protein_g": 8,
    "kcal": 350,
-   "reason": "vegetable curry, minimal meat"
+   "reason": "vegetable curry with rice"
   },
   {
    "restaurant": "OTTO",
@@ -341,8 +341,8 @@
    "category": "",
    "price": "",
    "protein_g": 6,
-   "kcal": 210,
-   "reason": "vegetable soup with dumplings, light"
+   "kcal": 180,
+   "reason": "vegetable soup with dumplings"
   },
   {
    "restaurant": "SESTKA",
@@ -352,7 +352,7 @@
    "price": "8,50 eur",
    "protein_g": 0,
    "kcal": 0,
-   "reason": "price only, no dish data"
+   "reason": "No dish data provided"
   }
  ],
  "warnings": [
