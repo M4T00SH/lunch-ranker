@@ -1,7 +1,7 @@
 {
  "date": "2026-12-10",
  "day_label": "Štvrtok 10.12.2026",
- "generated_at": "10:45",
+ "generated_at": "11:30",
  "method": "AI (Groq)",
  "dishes": [
   {
@@ -12,7 +12,7 @@
    "price": "11,49 €",
    "protein_g": 45,
    "kcal": 720,
-   "reason": "pulled pork, fatty, sauce"
+   "reason": "pulled pork, fatty cut"
   },
   {
    "restaurant": "MINT",
@@ -22,7 +22,7 @@
    "price": "13.50 €",
    "protein_g": 38,
    "kcal": 560,
-   "reason": "salmon + rice, veg, sauce"
+   "reason": "salmon, rice, veg, sauce"
   },
   {
    "restaurant": "UMAMI",
@@ -52,7 +52,7 @@
    "price": "8.40 €",
    "protein_g": 32,
    "kcal": 460,
-   "reason": "grilled chicken salad with bacon, pesto mayo"
+   "reason": "grilled chicken salad with bacon, egg, pesto"
   },
   {
    "restaurant": "FOOD GARDEN",
@@ -61,7 +61,7 @@
    "category": "Denné menu",
    "price": "8.60€",
    "protein_g": 30,
-   "kcal": 460,
+   "kcal": 470,
    "reason": "honey glazed chicken, edamame, rice"
   },
   {
@@ -82,7 +82,7 @@
    "price": "8.60€",
    "protein_g": 28,
    "kcal": 420,
-   "reason": "same chicken, roasted veg"
+   "reason": "same chicken with roasted veg"
   },
   {
    "restaurant": "SESTKA",
@@ -91,7 +91,7 @@
    "category": "",
    "price": "8 eur",
    "protein_g": 28,
-   "kcal": 560,
+   "kcal": 580,
    "reason": "fried chicken, rice, potatoes, tartar"
   },
   {
@@ -103,6 +103,16 @@
    "protein_g": 28,
    "kcal": 620,
    "reason": "battered cod, fries, aioli"
+  },
+  {
+   "restaurant": "FOOD GARDEN",
+   "name": "Morčacie soté na Čínsky spôsob, jazmínová ryža",
+   "weight": "150g",
+   "category": "Denné menu",
+   "price": "8.90€",
+   "protein_g": 27,
+   "kcal": 440,
+   "reason": "turkey sauté, jasmine rice"
   },
   {
    "restaurant": "NOSTALGIA",
@@ -121,7 +131,7 @@
    "category": "Hlavné jedlo",
    "price": "",
    "protein_g": 26,
-   "kcal": 540,
+   "kcal": 530,
    "reason": "roasted duck, cabbage, potato pancakes"
   },
   {
@@ -133,16 +143,6 @@
    "protein_g": 26,
    "kcal": 540,
    "reason": "chicken cutlets, nacho crust, salad, rice"
-  },
-  {
-   "restaurant": "FOOD GARDEN",
-   "name": "Morčacie soté na Čínsky spôsob, jazmínová ryža",
-   "weight": "150g",
-   "category": "Denné menu",
-   "price": "8.90€",
-   "protein_g": 25,
-   "kcal": 440,
-   "reason": "turkey sauté, jasmine rice"
   },
   {
    "restaurant": "KOLKOVNA",
@@ -161,7 +161,7 @@
    "category": "",
    "price": "8 eur",
    "protein_g": 24,
-   "kcal": 530,
+   "kcal": 560,
    "reason": "pork sauté, mushrooms, carrots, mash"
   },
   {
@@ -175,16 +175,6 @@
    "reason": "beef stew with tarhoňa"
   },
   {
-   "restaurant": "OTTO",
-   "name": "Kurací paprikáš",
-   "weight": "",
-   "category": "",
-   "price": "",
-   "protein_g": 22,
-   "kcal": 340,
-   "reason": "chicken paprikash, sauce"
-  },
-  {
    "restaurant": "FOOD GARDEN",
    "name": "Bravčový karbonátok, zemiakový prívarok na kyslo, chlieb",
    "weight": "170g",
@@ -193,6 +183,16 @@
    "protein_g": 22,
    "kcal": 380,
    "reason": "pork cutlet, sour potatoes, bread"
+  },
+  {
+   "restaurant": "OTTO",
+   "name": "Kurací paprikáš",
+   "weight": "",
+   "category": "",
+   "price": "",
+   "protein_g": 22,
+   "kcal": 380,
+   "reason": "chicken paprikash, typical portion"
   },
   {
    "restaurant": "APOLKA",
@@ -212,7 +212,7 @@
    "price": "",
    "protein_g": 20,
    "kcal": 380,
-   "reason": "grilled cheese, salad, yogurt dressing, pizza base"
+   "reason": "grilled cheese, salad, yogurt dressing"
   },
   {
    "restaurant": "UMAMI",
@@ -232,17 +232,7 @@
    "price": "7.90 €",
    "protein_g": 18,
    "kcal": 420,
-   "reason": "Greek moussaka main portion"
-  },
-  {
-   "restaurant": "FOOD GARDEN",
-   "name": "Cícerovo - zeleninové ragú, kuskus",
-   "weight": "300g",
-   "category": "Denné menu",
-   "price": "8.00€",
-   "protein_g": 16,
-   "kcal": 380,
-   "reason": "chickpea veg ragú, couscous"
+   "reason": "same moussaka as 29, main only"
   },
   {
    "restaurant": "SESTKA",
@@ -255,16 +245,6 @@
    "reason": "lentil soup with sausage"
   },
   {
-   "restaurant": "UMAMI",
-   "name": "Šalát s pečenou tekvicou a feta syrom 🎃🍁🥗 (pečená tekvica, chrumkavý cícer, feta syr, tekvicové semiačka, listový šalát, horčicový dresing)",
-   "weight": "350 g",
-   "category": "Šaláty samostnatne",
-   "price": "8.40 €",
-   "protein_g": 14,
-   "kcal": 350,
-   "reason": "roasted pumpkin salad with feta"
-  },
-  {
    "restaurant": "MINT",
    "name": "(paradajková omáčka, mozzarella fior di latte,, červená cibuľa)",
    "weight": "320 g | 50 g",
@@ -275,24 +255,34 @@
    "reason": "mozzarella, tomato sauce, onion"
   },
   {
-   "restaurant": "OTTO",
-   "name": "Chilli sin carne",
-   "weight": "",
-   "category": "",
-   "price": "",
-   "protein_g": 12,
-   "kcal": 260,
-   "reason": "vegetarian chili, beans"
-  },
-  {
    "restaurant": "UMAMI",
    "name": "Tagliatelle s tekvicovou omáčkou, štajerským olejom a parmezánom",
    "weight": "350 g",
    "category": "MENU - hlavné jedlá a šaláty s polievkou",
    "price": "8.40 €",
+   "protein_g": 14,
+   "kcal": 460,
+   "reason": "tagliatelle pumpkin sauce, cheese"
+  },
+  {
+   "restaurant": "FOOD GARDEN",
+   "name": "Cícerovo - zeleninové ragú, kuskus",
+   "weight": "300g",
+   "category": "Denné menu",
+   "price": "8.00€",
+   "protein_g": 12,
+   "kcal": 350,
+   "reason": "chickpea veg ragú, couscous"
+  },
+  {
+   "restaurant": "UMAMI",
+   "name": "Šalát s pečenou tekvicou a feta syrom 🎃🍁🥗 (pečená tekvica, chrumkavý cícer, feta syr, tekvicové semiačka, listový šalát, horčicový dresing)",
+   "weight": "350 g",
+   "category": "Šaláty samostnatne",
+   "price": "8.40 €",
    "protein_g": 12,
    "kcal": 380,
-   "reason": "tagliatelle pumpkin sauce, parmesan"
+   "reason": "roasted pumpkin salad with feta"
   },
   {
    "restaurant": "MINT",
@@ -311,8 +301,8 @@
    "category": "Šaláty samostnatne",
    "price": "8.40 €",
    "protein_g": 10,
-   "kcal": 260,
-   "reason": "goat cheese salad with beet"
+   "kcal": 300,
+   "reason": "goat cheese salad, nuts"
   },
   {
    "restaurant": "MESTIANSKY PIVOVAR",
@@ -321,8 +311,18 @@
    "category": "Štvrtok",
    "price": "10.50 €",
    "protein_g": 10,
-   "kcal": 460,
+   "kcal": 440,
    "reason": "spaghetti aglio e olio with cheese"
+  },
+  {
+   "restaurant": "OTTO",
+   "name": "Chilli sin carne",
+   "weight": "",
+   "category": "",
+   "price": "",
+   "protein_g": 9,
+   "kcal": 250,
+   "reason": "vegan chili, beans"
   },
   {
    "restaurant": "KOLKOVNA",
@@ -342,7 +342,7 @@
    "price": "9,99 €",
    "protein_g": 6,
    "kcal": 340,
-   "reason": "sweet pancakes with butter"
+   "reason": "sweet pancakes with butter sauce"
   },
   {
    "restaurant": "OTTO",
@@ -351,8 +351,8 @@
    "category": "",
    "price": "",
    "protein_g": 5,
-   "kcal": 120,
-   "reason": "plain tomato soup"
+   "kcal": 80,
+   "reason": "tomato soup, light"
   },
   {
    "restaurant": "SESTKA",
@@ -362,7 +362,7 @@
    "price": "8,50 eur",
    "protein_g": 0,
    "kcal": 0,
-   "reason": "no dish info"
+   "reason": "price menu, no dish"
   }
  ],
  "warnings": [
