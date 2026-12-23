@@ -1,7 +1,7 @@
 {
  "date": "2026-12-23",
  "day_label": "Streda 23.12.2026",
- "generated_at": "10:45",
+ "generated_at": "11:31",
  "method": "AI (Groq)",
  "dishes": [
   {
@@ -10,99 +10,9 @@
    "weight": "400 g | 160 g",
    "category": "",
    "price": "12.90 €",
-   "protein_g": 45,
-   "kcal": 620,
-   "reason": "400g beef, cream sauce, moderate fat"
-  },
-  {
-   "restaurant": "WERK",
-   "name": "grilované kuracie stehná na citrónoch, pečené zemiaky, medová cibuľa, rozmarín",
-   "weight": "350 g",
-   "category": "",
-   "price": "",
-   "protein_g": 38,
-   "kcal": 660,
-   "reason": "grilled chicken thigh, potatoes, oil"
-  },
-  {
-   "restaurant": "NOSTALGIA",
-   "name": "II. Grilovaná bravčová panenka, krémová dijónska omáčka, dusená ryža, šalátik 140/200g + polievka",
-   "weight": "140/200g",
-   "category": "Hlavné jedlo",
-   "price": "",
-   "protein_g": 35,
-   "kcal": 680,
-   "reason": "pork tenderloin, cream sauce, rice, salad"
-  },
-  {
-   "restaurant": "FOOD GARDEN",
-   "name": "Grilované kuracie prsia, omáčka z pečených paprík, ryža",
-   "weight": "150g",
-   "category": "Denné menu",
-   "price": "8.60€",
-   "protein_g": 32,
-   "kcal": 460,
-   "reason": "grilled chicken breast, pepper sauce, rice"
-  },
-  {
-   "restaurant": "NOSTALGIA",
-   "name": "V. Pečené kačacie stehno, dusená červená kapusta, 2ks zemiakové lokše 240/120/120 + polievka",
-   "weight": "",
-   "category": "Hlavné jedlo",
-   "price": "",
-   "protein_g": 32,
-   "kcal": 750,
-   "reason": "roasted duck leg, cabbage, potato pancakes"
-  },
-  {
-   "restaurant": "FOOD GARDEN",
-   "name": "Grilované kuracie prsia, omáčka z pečených paprík, čerstvá zelenina",
-   "weight": "150g",
-   "category": "Denné menu",
-   "price": "8.60€",
-   "protein_g": 30,
-   "kcal": 420,
-   "reason": "grilled chicken, pepper sauce, veg"
-  },
-  {
-   "restaurant": "MINT",
-   "name": "vypráža ný s yr so z emiakovou kašou (domáca tatárska omáčka, nakladaná uhorka,, bylinkový olej, pažítka)",
-   "weight": "380 g",
-   "category": "",
-   "price": "11.90 €",
-   "protein_g": 30,
-   "kcal": 550,
-   "reason": "fried cheese, egg, tartar sauce, heavy batter"
-  },
-  {
-   "restaurant": "NOSTALGIA",
-   "name": "IV. Vyprážaný kurací / bravčový rezeň, viedenský zemiakový šalát 140/250 + polievka",
-   "weight": "",
-   "category": "Hlavné jedlo",
-   "price": "",
-   "protein_g": 28,
-   "kcal": 730,
-   "reason": "fried meat cutlet, potato salad, soup"
-  },
-  {
-   "restaurant": "NOSTALGIA",
-   "name": "I. Vyprážaný syr, hranolky, domáca tatárska omáčka 140/200/20 + polievka",
-   "weight": "",
-   "category": "Hlavné jedlo",
-   "price": "",
-   "protein_g": 25,
-   "kcal": 720,
-   "reason": "fried cheese, fries, tartar sauce, soup"
-  },
-  {
-   "restaurant": "APOLKA",
-   "name": "Bryndzové halušky s vypraženou slaninou",
-   "weight": "",
-   "category": "Hlavné Jedlo",
-   "price": "",
-   "protein_g": 22,
-   "kcal": 560,
-   "reason": "potato dumplings, bryndza, bacon"
+   "protein_g": 105,
+   "kcal": 2700,
+   "reason": "Large beef portion with sauce"
   },
   {
    "restaurant": "ST.GERMAIN",
@@ -110,19 +20,79 @@
    "weight": "300 g",
    "category": "",
    "price": "11,49 €",
-   "protein_g": 20,
-   "kcal": 540,
-   "reason": "linseed fish, red pesto, oil"
+   "protein_g": 63,
+   "kcal": 450,
+   "reason": "Fish with red pesto"
+  },
+  {
+   "restaurant": "WERK",
+   "name": "grilované kuracie stehná na citrónoch, pečené zemiaky, medová cibuľa, rozmarín",
+   "weight": "350 g",
+   "category": "",
+   "price": "",
+   "protein_g": 57,
+   "kcal": 430,
+   "reason": "Grilled chicken thighs with potatoes"
+  },
+  {
+   "restaurant": "MINT",
+   "name": "vypráža ný s yr so z emiakovou kašou (domáca tatárska omáčka, nakladaná uhorka,, bylinkový olej, pažítka)",
+   "weight": "380 g",
+   "category": "",
+   "price": "11.90 €",
+   "protein_g": 50,
+   "kcal": 550,
+   "reason": "Fried fish with egg sauce"
   },
   {
    "restaurant": "FOOD GARDEN",
-   "name": "Vyprážaný oštiepok, steakové hranolky, tatárska omáčka",
-   "weight": "120g",
+   "name": "Grilované kuracie prsia, omáčka z pečených paprík, čerstvá zelenina",
+   "weight": "150g",
    "category": "Denné menu",
-   "price": "8.40€",
-   "protein_g": 20,
+   "price": "8.60€",
+   "protein_g": 48,
+   "kcal": 350,
+   "reason": "Grilled chicken with veg"
+  },
+  {
+   "restaurant": "FOOD GARDEN",
+   "name": "Grilované kuracie prsia, omáčka z pečených paprík, ryža",
+   "weight": "150g",
+   "category": "Denné menu",
+   "price": "8.60€",
+   "protein_g": 48,
+   "kcal": 500,
+   "reason": "Grilled chicken, pepper sauce, rice"
+  },
+  {
+   "restaurant": "NOSTALGIA",
+   "name": "II. Grilovaná bravčová panenka, krémová dijónska omáčka, dusená ryža, šalátik 140/200g + polievka",
+   "weight": "140/200g",
+   "category": "Hlavné jedlo",
+   "price": "",
+   "protein_g": 36,
+   "kcal": 590,
+   "reason": "Pork tenderloin, rice, sauce, salad"
+  },
+  {
+   "restaurant": "NOSTALGIA",
+   "name": "V. Pečené kačacie stehno, dusená červená kapusta, 2ks zemiakové lokše 240/120/120 + polievka",
+   "weight": "",
+   "category": "Hlavné jedlo",
+   "price": "",
+   "protein_g": 36,
    "kcal": 680,
-   "reason": "fried cheese, steak fries, tartar"
+   "reason": "Roasted duck leg, cabbage, potato pancakes, soup"
+  },
+  {
+   "restaurant": "NOSTALGIA",
+   "name": "IV. Vyprážaný kurací / bravčový rezeň, viedenský zemiakový šalát 140/250 + polievka",
+   "weight": "",
+   "category": "Hlavné jedlo",
+   "price": "",
+   "protein_g": 30,
+   "kcal": 650,
+   "reason": "Fried schnitzel with potato salad, soup"
   },
   {
    "restaurant": "FOOD GARDEN",
@@ -130,9 +100,49 @@
    "weight": "170g",
    "category": "Denné menu",
    "price": "8.40€",
-   "protein_g": 18,
+   "protein_g": 29,
    "kcal": 500,
-   "reason": "pork meatballs, tomato sauce, dumpling"
+   "reason": "Pork meatballs, tomato sauce, dumpling"
+  },
+  {
+   "restaurant": "NOSTALGIA",
+   "name": "I. Vyprážaný syr, hranolky, domáca tatárska omáčka 140/200/20 + polievka",
+   "weight": "",
+   "category": "Hlavné jedlo",
+   "price": "",
+   "protein_g": 26,
+   "kcal": 780,
+   "reason": "Fried cheese, fries, sauce, soup"
+  },
+  {
+   "restaurant": "FOOD GARDEN",
+   "name": "Vyprážaný oštiepok, steakové hranolky, tatárska omáčka",
+   "weight": "120g",
+   "category": "Denné menu",
+   "price": "8.40€",
+   "protein_g": 23,
+   "kcal": 630,
+   "reason": "Fried cheese, steak fries, sauce"
+  },
+  {
+   "restaurant": "APOLKA",
+   "name": "Bryndzové halušky s vypraženou slaninou",
+   "weight": "",
+   "category": "Hlavné Jedlo",
+   "price": "",
+   "protein_g": 21,
+   "kcal": 600,
+   "reason": "Bryndzové halušky with bacon"
+  },
+  {
+   "restaurant": "OTTO",
+   "name": "Brunchu do 15:00",
+   "weight": "",
+   "category": "",
+   "price": "",
+   "protein_g": 20,
+   "kcal": 500,
+   "reason": "Typical brunch plate"
   },
   {
    "restaurant": "WERK",
@@ -140,19 +150,9 @@
    "weight": "300 g",
    "category": "MEALS",
    "price": "",
-   "protein_g": 12,
-   "kcal": 380,
-   "reason": "gnocchi with veg, pecorino adds protein"
-  },
-  {
-   "restaurant": "ST.GERMAIN",
-   "name": "Hortobádske palacinky",
-   "weight": "320 g",
-   "category": "",
-   "price": "11,49 €",
-   "protein_g": 10,
-   "kcal": 460,
-   "reason": "Hungarian pancakes, sweet filling"
+   "protein_g": 14,
+   "kcal": 320,
+   "reason": "Gnocchi with veg and cheese"
   },
   {
    "restaurant": "FOOD GARDEN",
@@ -160,9 +160,19 @@
    "weight": "320g",
    "category": "Denné menu",
    "price": "8.40€",
+   "protein_g": 10,
+   "kcal": 700,
+   "reason": "Nutella pancakes"
+  },
+  {
+   "restaurant": "ST.GERMAIN",
+   "name": "Hortobádske palacinky",
+   "weight": "320 g",
+   "category": "",
+   "price": "11,49 €",
    "protein_g": 8,
-   "kcal": 560,
-   "reason": "crepes with Nutella, sugary"
+   "kcal": 600,
+   "reason": "Hortobádske sweet pancakes"
   },
   {
    "restaurant": "KOLKOVNA",
@@ -172,17 +182,7 @@
    "price": "",
    "protein_g": 0,
    "kcal": 0,
-   "reason": "no menu offered"
-  },
-  {
-   "restaurant": "OTTO",
-   "name": "Brunchu do 15:00",
-   "weight": "",
-   "category": "",
-   "price": "",
-   "protein_g": 0,
-   "kcal": 0,
-   "reason": "brunch offer, no specific dish"
+   "reason": "No menu provided"
   }
  ],
  "warnings": [
