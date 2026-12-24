@@ -1,8 +1,8 @@
 {
  "date": "2026-12-24",
  "day_label": "Štvrtok 24.12.2026",
- "generated_at": "10:45",
- "method": "AI (Groq)",
+ "generated_at": "11:30",
+ "method": "AI (Gemini via Google AI)",
  "dishes": [
   {
    "restaurant": "ST.GERMAIN",
@@ -10,9 +10,9 @@
    "weight": "300 g",
    "category": "",
    "price": "11,49 €",
-   "protein_g": 75,
-   "kcal": 750,
-   "reason": "300g pulled pork typical"
+   "protein_g": 38,
+   "kcal": 720,
+   "reason": "Slow-cooked pulled pork with barbecue sauce and sides, 300g portion."
   },
   {
    "restaurant": "ST.GERMAIN",
@@ -20,9 +20,9 @@
    "weight": "180 g",
    "category": "",
    "price": "9,99 €",
-   "protein_g": 5,
-   "kcal": 350,
-   "reason": "180g dessert pancakes estimate"
+   "protein_g": 9,
+   "kcal": 480,
+   "reason": "Flambéed crepes in rich orange-almond butter sauce, 180g portion."
   },
   {
    "restaurant": "MINT",
@@ -32,7 +32,7 @@
    "price": "",
    "protein_g": 0,
    "kcal": 0,
-   "reason": "No menu offered"
+   "reason": "Not a food item, notice that menu is not served."
   },
   {
    "restaurant": "MINT",
@@ -42,7 +42,7 @@
    "price": "",
    "protein_g": 0,
    "kcal": 0,
-   "reason": "No menu offered"
+   "reason": "Not a food item, restaurant notice."
   },
   {
    "restaurant": "KOLKOVNA",
@@ -52,7 +52,7 @@
    "price": "",
    "protein_g": 0,
    "kcal": 0,
-   "reason": "No menu offered"
+   "reason": "Not a food item, lunch menu not available."
   },
   {
    "restaurant": "OTTO",
@@ -62,7 +62,7 @@
    "price": "",
    "protein_g": 0,
    "kcal": 0,
-   "reason": "No menu offered"
+   "reason": "Restaurant is closed, not a food item."
   }
  ],
  "warnings": [
