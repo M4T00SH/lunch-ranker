@@ -1,178 +1,48 @@
 {
- "date": "2026-12-23",
- "day_label": "Streda 23.12.2026",
- "generated_at": "11:31",
+ "date": "2026-12-24",
+ "day_label": "Štvrtok 24.12.2026",
+ "generated_at": "10:45",
  "method": "AI (Groq)",
  "dishes": [
   {
-   "restaurant": "MINT",
-   "name": "hovädzí (konfitované hovädzie mäso, šampiňóny,, dijonská horčica, smotana)",
-   "weight": "400 g | 160 g",
-   "category": "",
-   "price": "12.90 €",
-   "protein_g": 105,
-   "kcal": 2700,
-   "reason": "Large beef portion with sauce"
-  },
-  {
    "restaurant": "ST.GERMAIN",
-   "name": "Čerstvé linquine s červeným pestom",
+   "name": "Pulled Pork",
    "weight": "300 g",
    "category": "",
    "price": "11,49 €",
-   "protein_g": 63,
-   "kcal": 450,
-   "reason": "Fish with red pesto"
+   "protein_g": 75,
+   "kcal": 750,
+   "reason": "300g pulled pork typical"
   },
   {
-   "restaurant": "WERK",
-   "name": "grilované kuracie stehná na citrónoch, pečené zemiaky, medová cibuľa, rozmarín",
-   "weight": "350 g",
+   "restaurant": "ST.GERMAIN",
+   "name": "Flambované palacinky na pomarančovo-mandľovom masle",
+   "weight": "180 g",
    "category": "",
-   "price": "",
-   "protein_g": 57,
-   "kcal": 430,
-   "reason": "Grilled chicken thighs with potatoes"
-  },
-  {
-   "restaurant": "MINT",
-   "name": "vypráža ný s yr so z emiakovou kašou (domáca tatárska omáčka, nakladaná uhorka,, bylinkový olej, pažítka)",
-   "weight": "380 g",
-   "category": "",
-   "price": "11.90 €",
-   "protein_g": 50,
-   "kcal": 550,
-   "reason": "Fried fish with egg sauce"
-  },
-  {
-   "restaurant": "FOOD GARDEN",
-   "name": "Grilované kuracie prsia, omáčka z pečených paprík, čerstvá zelenina",
-   "weight": "150g",
-   "category": "Denné menu",
-   "price": "8.60€",
-   "protein_g": 48,
+   "price": "9,99 €",
+   "protein_g": 5,
    "kcal": 350,
-   "reason": "Grilled chicken with veg"
+   "reason": "180g dessert pancakes estimate"
   },
   {
-   "restaurant": "FOOD GARDEN",
-   "name": "Grilované kuracie prsia, omáčka z pečených paprík, ryža",
-   "weight": "150g",
-   "category": "Denné menu",
-   "price": "8.60€",
-   "protein_g": 48,
-   "kcal": 500,
-   "reason": "Grilled chicken, pepper sauce, rice"
-  },
-  {
-   "restaurant": "NOSTALGIA",
-   "name": "II. Grilovaná bravčová panenka, krémová dijónska omáčka, dusená ryža, šalátik 140/200g + polievka",
-   "weight": "140/200g",
-   "category": "Hlavné jedlo",
-   "price": "",
-   "protein_g": 36,
-   "kcal": 590,
-   "reason": "Pork tenderloin, rice, sauce, salad"
-  },
-  {
-   "restaurant": "NOSTALGIA",
-   "name": "V. Pečené kačacie stehno, dusená červená kapusta, 2ks zemiakové lokše 240/120/120 + polievka",
-   "weight": "",
-   "category": "Hlavné jedlo",
-   "price": "",
-   "protein_g": 36,
-   "kcal": 680,
-   "reason": "Roasted duck leg, cabbage, potato pancakes, soup"
-  },
-  {
-   "restaurant": "NOSTALGIA",
-   "name": "IV. Vyprážaný kurací / bravčový rezeň, viedenský zemiakový šalát 140/250 + polievka",
-   "weight": "",
-   "category": "Hlavné jedlo",
-   "price": "",
-   "protein_g": 30,
-   "kcal": 650,
-   "reason": "Fried schnitzel with potato salad, soup"
-  },
-  {
-   "restaurant": "FOOD GARDEN",
-   "name": "Bravčové guľky v paradajkovej omáčke, knedľa",
-   "weight": "170g",
-   "category": "Denné menu",
-   "price": "8.40€",
-   "protein_g": 29,
-   "kcal": 500,
-   "reason": "Pork meatballs, tomato sauce, dumpling"
-  },
-  {
-   "restaurant": "NOSTALGIA",
-   "name": "I. Vyprážaný syr, hranolky, domáca tatárska omáčka 140/200/20 + polievka",
-   "weight": "",
-   "category": "Hlavné jedlo",
-   "price": "",
-   "protein_g": 26,
-   "kcal": 780,
-   "reason": "Fried cheese, fries, sauce, soup"
-  },
-  {
-   "restaurant": "FOOD GARDEN",
-   "name": "Vyprážaný oštiepok, steakové hranolky, tatárska omáčka",
-   "weight": "120g",
-   "category": "Denné menu",
-   "price": "8.40€",
-   "protein_g": 23,
-   "kcal": 630,
-   "reason": "Fried cheese, steak fries, sauce"
-  },
-  {
-   "restaurant": "APOLKA",
-   "name": "Bryndzové halušky s vypraženou slaninou",
-   "weight": "",
-   "category": "Hlavné Jedlo",
-   "price": "",
-   "protein_g": 21,
-   "kcal": 600,
-   "reason": "Bryndzové halušky with bacon"
-  },
-  {
-   "restaurant": "OTTO",
-   "name": "Brunchu do 15:00",
+   "restaurant": "MINT",
+   "name": "V TENTO DEŇ SA MENU NEPODÁVA. (P IATOK)",
    "weight": "",
    "category": "",
    "price": "",
-   "protein_g": 20,
-   "kcal": 500,
-   "reason": "Typical brunch plate"
+   "protein_g": 0,
+   "kcal": 0,
+   "reason": "No menu offered"
   },
   {
-   "restaurant": "WERK",
-   "name": "zemiakové gnocchi, hrášok, cuketa, špenát,šalviové maslo, pecorino syr",
-   "weight": "300 g",
-   "category": "MEALS",
-   "price": "",
-   "protein_g": 14,
-   "kcal": 320,
-   "reason": "Gnocchi with veg and cheese"
-  },
-  {
-   "restaurant": "FOOD GARDEN",
-   "name": "Palacinky s nutelou",
-   "weight": "320g",
-   "category": "Denné menu",
-   "price": "8.40€",
-   "protein_g": 10,
-   "kcal": 700,
-   "reason": "Nutella pancakes"
-  },
-  {
-   "restaurant": "ST.GERMAIN",
-   "name": "Hortobádske palacinky",
-   "weight": "320 g",
+   "restaurant": "MINT",
+   "name": "V TE N TO DEŇ S A MEN U NEPODÁVA.",
+   "weight": "",
    "category": "",
-   "price": "11,49 €",
-   "protein_g": 8,
-   "kcal": 600,
-   "reason": "Hortobádske sweet pancakes"
+   "price": "",
+   "protein_g": 0,
+   "kcal": 0,
+   "reason": "No menu offered"
   },
   {
    "restaurant": "KOLKOVNA",
@@ -182,16 +52,29 @@
    "price": "",
    "protein_g": 0,
    "kcal": 0,
-   "reason": "No menu provided"
+   "reason": "No menu offered"
+  },
+  {
+   "restaurant": "OTTO",
+   "name": "zatvorené",
+   "weight": "",
+   "category": "",
+   "price": "",
+   "protein_g": 0,
+   "kcal": 0,
+   "reason": "No menu offered"
   }
  ],
  "warnings": [
-  "PICKNICK: no dishes found for Streda",
+  "PICKNICK: no dishes found for Štvrtok",
   "couldn't read FAJNE JEDLO today (ValueError)",
   "couldn't read DOCK7 today (ValueError)",
+  "couldn't read NOSTALGIA today (ValueError)",
   "couldn't read MESTIANSKY PIVOVAR today (HTTPError)",
   "SESTKA: still shows PIATOK 18. 12. 2026",
-  "UMAMI: no dishes found for Streda",
-  "couldn't read LUCA today (ConnectionError)"
+  "APOLKA: today's day is not in the menu PDF",
+  "FOOD GARDEN: no dishes found for Štvrtok",
+  "UMAMI: no dishes found for Štvrtok",
+  "LUCA: no 'Obedové menu' category on the page"
  ]
 }
