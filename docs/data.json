@@ -1,7 +1,7 @@
 {
  "date": "2026-12-25",
  "day_label": "Piatok 25.12.2026",
- "generated_at": "10:45",
+ "generated_at": "11:31",
  "method": "AI (Gemini via Google AI)",
  "dishes": [
   {
@@ -11,8 +11,8 @@
    "category": "",
    "price": "16,99 €",
    "protein_g": 38,
-   "kcal": 680,
-   "reason": "Braised veal cheeks in rich wine sauce with typical starch side."
+   "kcal": 620,
+   "reason": "Braised veal cheeks in rich wine reduction with side."
   },
   {
    "restaurant": "ST.GERMAIN",
@@ -21,8 +21,8 @@
    "category": "",
    "price": "11,49 €",
    "protein_g": 28,
-   "kcal": 690,
-   "reason": "Baked sandwich layered with salmon, bechamel, and melted cheese."
+   "kcal": 680,
+   "reason": "Baked sandwich with salmon, béchamel sauce, and melted cheese."
   },
   {
    "restaurant": "KOLKOVNA",
@@ -32,7 +32,7 @@
    "price": "",
    "protein_g": 0,
    "kcal": 0,
-   "reason": "No menu available, not a food item."
+   "reason": "Not a dish; indicates no menu available."
   },
   {
    "restaurant": "OTTO",
@@ -42,7 +42,7 @@
    "price": "",
    "protein_g": 0,
    "kcal": 0,
-   "reason": "Restaurant is closed, not a food item."
+   "reason": "Restaurant is closed; not a dish."
   }
  ],
  "warnings": [
