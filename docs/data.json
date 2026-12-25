@@ -1,48 +1,28 @@
 {
- "date": "2026-12-24",
- "day_label": "Štvrtok 24.12.2026",
- "generated_at": "11:30",
+ "date": "2026-12-25",
+ "day_label": "Piatok 25.12.2026",
+ "generated_at": "10:45",
  "method": "AI (Gemini via Google AI)",
  "dishes": [
   {
    "restaurant": "ST.GERMAIN",
-   "name": "Pulled Pork",
-   "weight": "300 g",
+   "name": "Teľacie líčka na červenom víne",
+   "weight": "350 g",
    "category": "",
-   "price": "11,49 €",
+   "price": "16,99 €",
    "protein_g": 38,
-   "kcal": 720,
-   "reason": "Slow-cooked pulled pork with barbecue sauce and sides, 300g portion."
+   "kcal": 680,
+   "reason": "Braised veal cheeks in rich wine sauce with typical starch side."
   },
   {
    "restaurant": "ST.GERMAIN",
-   "name": "Flambované palacinky na pomarančovo-mandľovom masle",
-   "weight": "180 g",
+   "name": "Lososový Croque Monsieur",
+   "weight": "280 g",
    "category": "",
-   "price": "9,99 €",
-   "protein_g": 9,
-   "kcal": 480,
-   "reason": "Flambéed crepes in rich orange-almond butter sauce, 180g portion."
-  },
-  {
-   "restaurant": "MINT",
-   "name": "V TENTO DEŇ SA MENU NEPODÁVA. (P IATOK)",
-   "weight": "",
-   "category": "",
-   "price": "",
-   "protein_g": 0,
-   "kcal": 0,
-   "reason": "Not a food item, notice that menu is not served."
-  },
-  {
-   "restaurant": "MINT",
-   "name": "V TE N TO DEŇ S A MEN U NEPODÁVA.",
-   "weight": "",
-   "category": "",
-   "price": "",
-   "protein_g": 0,
-   "kcal": 0,
-   "reason": "Not a food item, restaurant notice."
+   "price": "11,49 €",
+   "protein_g": 28,
+   "kcal": 690,
+   "reason": "Baked sandwich layered with salmon, bechamel, and melted cheese."
   },
   {
    "restaurant": "KOLKOVNA",
@@ -52,7 +32,7 @@
    "price": "",
    "protein_g": 0,
    "kcal": 0,
-   "reason": "Not a food item, lunch menu not available."
+   "reason": "No menu available, not a food item."
   },
   {
    "restaurant": "OTTO",
@@ -66,15 +46,14 @@
   }
  ],
  "warnings": [
-  "PICKNICK: no dishes found for Štvrtok",
+  "PICKNICK: no dishes found for Piatok",
   "couldn't read FAJNE JEDLO today (ValueError)",
   "couldn't read DOCK7 today (ValueError)",
   "couldn't read NOSTALGIA today (ValueError)",
   "couldn't read MESTIANSKY PIVOVAR today (HTTPError)",
-  "SESTKA: still shows PIATOK 18. 12. 2026",
-  "APOLKA: today's day is not in the menu PDF",
-  "FOOD GARDEN: no dishes found for Štvrtok",
-  "UMAMI: no dishes found for Štvrtok",
+  "SESTKA: no dishes found for Piatok",
+  "FOOD GARDEN: no dishes found for Piatok",
+  "UMAMI: no dishes found for Piatok",
   "LUCA: no 'Obedové menu' category on the page"
  ]
 }
