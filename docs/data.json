@@ -1,58 +1,28 @@
 {
  "date": "2026-12-28",
  "day_label": "Pondelok 28.12.2026",
- "generated_at": "10:45",
+ "generated_at": "11:31",
  "method": "AI (Groq)",
  "dishes": [
-  {
-   "restaurant": "ST.GERMAIN",
-   "name": "St.Germain Pastrami sendvič",
-   "weight": "300 g",
-   "category": "",
-   "price": "14,49 €",
-   "protein_g": 30,
-   "kcal": 500,
-   "reason": "Pastrami sandwich, dense protein"
-  },
   {
    "restaurant": "WERK",
    "name": "trhané hovädzie plece, jazmínová ryža, vajce, mrkvové kimchi",
    "weight": "350 g",
    "category": "",
    "price": "",
-   "protein_g": 25,
-   "kcal": 450,
-   "reason": "Beef, rice, egg adds protein and calories"
+   "protein_g": 46,
+   "kcal": 550,
+   "reason": "Beef, rice, egg high protein, moderate calories"
   },
   {
-   "restaurant": "FOOD GARDEN",
-   "name": "Kurací steak na krémovej horčicovej omáčke, dusená zelenina",
-   "weight": "150g",
-   "category": "Denné menu",
-   "price": "8.60€",
-   "protein_g": 22,
-   "kcal": 340,
-   "reason": "Chicken steak with veg, lighter side"
-  },
-  {
-   "restaurant": "FOOD GARDEN",
-   "name": "Kurací steak na krémovej horčicovej omáčke, ryža",
-   "weight": "150g",
-   "category": "Denné menu",
-   "price": "8.60€",
-   "protein_g": 22,
-   "kcal": 380,
-   "reason": "Chicken steak with creamy sauce and rice"
-  },
-  {
-   "restaurant": "KOLKOVNA",
-   "name": "Kurací perkelt s cestovinou a kyslou uhorkou 150 g",
-   "weight": "150 g",
-   "category": "Jedlo dňa č.1",
-   "price": "",
-   "protein_g": 20,
-   "kcal": 300,
-   "reason": "Chicken perkelt with pasta, typical lunch"
+   "restaurant": "ST.GERMAIN",
+   "name": "St.Germain Pastrami sendvič",
+   "weight": "300 g",
+   "category": "",
+   "price": "14,49 €",
+   "protein_g": 44,
+   "kcal": 600,
+   "reason": "Pastrami sandwich, meat and bread heavy"
   },
   {
    "restaurant": "ST.GERMAIN",
@@ -60,29 +30,19 @@
    "weight": "270 g",
    "category": "",
    "price": "10,89 €",
-   "protein_g": 20,
-   "kcal": 400,
-   "reason": "Goat cheese baked, rich calories"
+   "protein_g": 40,
+   "kcal": 800,
+   "reason": "Baked goat cheese rich in protein and fat"
   },
   {
    "restaurant": "FOOD GARDEN",
-   "name": "Bravčový rezeň vyprážaný v corn flakes, zemiaky",
+   "name": "Kurací steak na krémovej horčicovej omáčke, ryža",
    "weight": "150g",
    "category": "Denné menu",
-   "price": "8.40€",
-   "protein_g": 20,
-   "kcal": 420,
-   "reason": "Breaded pork cutlet with potatoes"
-  },
-  {
-   "restaurant": "FOOD GARDEN",
-   "name": "Luskový prívarok na kyslo, varené vajíčko, varené zemiaky",
-   "weight": "300g",
-   "category": "Denné menu",
-   "price": "8.00€",
-   "protein_g": 18,
-   "kcal": 380,
-   "reason": "Bean stew, egg and potatoes"
+   "price": "8.60€",
+   "protein_g": 25,
+   "kcal": 230,
+   "reason": "Chicken steak with creamy sauce and rice"
   },
   {
    "restaurant": "OTTO",
@@ -90,9 +50,59 @@
    "weight": "",
    "category": "",
    "price": "",
-   "protein_g": 18,
-   "kcal": 420,
-   "reason": "Tagliatelle Bolognese, typical pasta dish"
+   "protein_g": 25,
+   "kcal": 500,
+   "reason": "Tagliatelle Bolognese, meat sauce protein"
+  },
+  {
+   "restaurant": "FOOD GARDEN",
+   "name": "Kurací steak na krémovej horčicovej omáčke, dusená zelenina",
+   "weight": "150g",
+   "category": "Denné menu",
+   "price": "8.60€",
+   "protein_g": 24,
+   "kcal": 210,
+   "reason": "Same steak, veg side lowers calories"
+  },
+  {
+   "restaurant": "KOLKOVNA",
+   "name": "Kurací perkelt s cestovinou a kyslou uhorkou 150 g",
+   "weight": "150 g",
+   "category": "Jedlo dňa č.1",
+   "price": "",
+   "protein_g": 24,
+   "kcal": 280,
+   "reason": "Chicken perkelt with pasta, modest protein"
+  },
+  {
+   "restaurant": "FOOD GARDEN",
+   "name": "Bravčový rezeň vyprážaný v corn flakes, zemiaky",
+   "weight": "150g",
+   "category": "Denné menu",
+   "price": "8.40€",
+   "protein_g": 23,
+   "kcal": 300,
+   "reason": "Pork cutlet breaded, potatoes moderate calories"
+  },
+  {
+   "restaurant": "FOOD GARDEN",
+   "name": "Luskový prívarok na kyslo, varené vajíčko, varené zemiaky",
+   "weight": "300g",
+   "category": "Denné menu",
+   "price": "8.00€",
+   "protein_g": 20,
+   "kcal": 350,
+   "reason": "Bean stew with egg and potatoes"
+  },
+  {
+   "restaurant": "KOLKOVNA",
+   "name": "Zemiakový prívarok s klobásou a chlebom 250 g",
+   "weight": "250 g",
+   "category": "Jedlo dňa č.2",
+   "price": "",
+   "protein_g": 17,
+   "kcal": 440,
+   "reason": "Sausage, potatoes, bread dense calories"
   },
   {
    "restaurant": "OTTO",
@@ -102,27 +112,7 @@
    "price": "",
    "protein_g": 15,
    "kcal": 300,
-   "reason": "Lentil stew, good protein"
-  },
-  {
-   "restaurant": "KOLKOVNA",
-   "name": "Zemiakový prívarok s klobásou a chlebom 250 g",
-   "weight": "250 g",
-   "category": "Jedlo dňa č.2",
-   "price": "",
-   "protein_g": 15,
-   "kcal": 350,
-   "reason": "Sausage and potatoes, hearty stew"
-  },
-  {
-   "restaurant": "WERK",
-   "name": "grilovaná marinovaná cuketa, šalát z pšeničného bulguru, paradajky,petržlenová vňať, feta dressing",
-   "weight": "300 g",
-   "category": "MEALS",
-   "price": "",
-   "protein_g": 12,
-   "kcal": 250,
-   "reason": "Veg salad with feta, moderate protein"
+   "reason": "Lentil stew, good protein, moderate calories"
   },
   {
    "restaurant": "OTTO",
@@ -132,7 +122,17 @@
    "price": "",
    "protein_g": 12,
    "kcal": 250,
-   "reason": "Pea soup with dumplings, modest protein"
+   "reason": "Pea soup with halušky, protein from peas"
+  },
+  {
+   "restaurant": "WERK",
+   "name": "grilovaná marinovaná cuketa, šalát z pšeničného bulguru, paradajky,petržlenová vňať, feta dressing",
+   "weight": "300 g",
+   "category": "MEALS",
+   "price": "",
+   "protein_g": 8,
+   "kcal": 250,
+   "reason": "Veg plate, bulgur, feta moderate protein"
   },
   {
    "restaurant": "FOOD GARDEN",
@@ -140,9 +140,9 @@
    "weight": "250g",
    "category": "Denné menu",
    "price": "8.40€",
-   "protein_g": 5,
+   "protein_g": 3,
    "kcal": 350,
-   "reason": "Sweet potato dumplings, low protein"
+   "reason": "Sweet potato dumplings, mostly carbs"
   }
  ],
  "warnings": [
