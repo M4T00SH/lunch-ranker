@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
  "day_label": "Utorok 29.12.2026",
- "generated_at": "10:45",
+ "generated_at": "11:30",
  "method": "AI (Gemini via Google AI)",
  "dishes": [
   {
@@ -12,7 +12,7 @@
    "price": "8.60€",
    "protein_g": 38,
    "kcal": 580,
-   "reason": "150g chicken breast in herbal sauce served with steamed rice."
+   "reason": "Lean chicken breast in herb gravy served with steamed rice."
   },
   {
    "restaurant": "OTTO",
@@ -21,8 +21,8 @@
    "category": "",
    "price": "",
    "protein_g": 38,
-   "kcal": 760,
-   "reason": "Breaded, fried pork cutlet with a standard side of potatoes."
+   "kcal": 620,
+   "reason": "Traditional breaded and fried pork cutlet."
   },
   {
    "restaurant": "WERK",
@@ -31,18 +31,8 @@
    "category": "",
    "price": "",
    "protein_g": 38,
-   "kcal": 820,
-   "reason": "Rich roast duck leg with bread dumplings and sweet red cabbage."
-  },
-  {
-   "restaurant": "APOLKA",
-   "name": "Cézar šalát s grilovanými kuracími prsiami a krutónmi z kváskového chleba",
-   "weight": "",
-   "category": "Hlavné Jedlo",
-   "price": "",
-   "protein_g": 37,
-   "kcal": 540,
-   "reason": "Grilled chicken breast, parmesan, croutons, and Caesar dressing over greens."
+   "kcal": 850,
+   "reason": "Roast duck leg with bread dumplings and braised red cabbage."
   },
   {
    "restaurant": "FOOD GARDEN",
@@ -51,8 +41,18 @@
    "category": "Denné menu",
    "price": "8.60€",
    "protein_g": 36,
-   "kcal": 380,
-   "reason": "150g lean chicken breast with sauce and low-calorie fresh vegetable salad."
+   "kcal": 360,
+   "reason": "Chicken breast with Provence herbs and fresh low-calorie vegetables."
+  },
+  {
+   "restaurant": "APOLKA",
+   "name": "Cézar šalát s grilovanými kuracími prsiami a krutónmi z kváskového chleba",
+   "weight": "",
+   "category": "Hlavné Jedlo",
+   "price": "",
+   "protein_g": 35,
+   "kcal": 540,
+   "reason": "Caesar salad with grilled chicken breast, parmesan, and croutons."
   },
   {
    "restaurant": "KOLKOVNA",
@@ -60,9 +60,9 @@
    "weight": "150 g",
    "category": "Jedlo dňa č.1",
    "price": "",
-   "protein_g": 36,
-   "kcal": 680,
-   "reason": "150g beef chili with beans paired with fried rice."
+   "protein_g": 34,
+   "kcal": 650,
+   "reason": "Ground beef chili stew served with toasted white rice."
   },
   {
    "restaurant": "FOOD GARDEN",
@@ -71,8 +71,8 @@
    "category": "Denné menu",
    "price": "8.40€",
    "protein_g": 34,
-   "kcal": 660,
-   "reason": "Pork stew in paprika sauce served with a portion of pasta."
+   "kcal": 690,
+   "reason": "Hearty pork stew in paprika gravy with boiled pasta elbows."
   },
   {
    "restaurant": "ST.GERMAIN",
@@ -81,8 +81,8 @@
    "category": "",
    "price": "11,49 €",
    "protein_g": 32,
-   "kcal": 650,
-   "reason": "Flour tortilla with chicken, parmesan, lettuce, and rich Caesar dressing."
+   "kcal": 620,
+   "reason": "Wheat tortilla filled with grilled chicken, cheese, and Caesar dressing."
   },
   {
    "restaurant": "ST.GERMAIN",
@@ -91,8 +91,8 @@
    "category": "",
    "price": "11,49 €",
    "protein_g": 28,
-   "kcal": 630,
-   "reason": "Baked toast with salmon, béchamel sauce, and melted cheese."
+   "kcal": 680,
+   "reason": "Baked sandwich with salmon, rich béchamel, and melted cheese."
   },
   {
    "restaurant": "KOLKOVNA",
@@ -100,9 +100,9 @@
    "weight": "120 g",
    "category": "Jedlo dňa č.2",
    "price": "",
-   "protein_g": 24,
-   "kcal": 740,
-   "reason": "120g fried breaded cheese with boiled potatoes and creamy tartar sauce."
+   "protein_g": 25,
+   "kcal": 760,
+   "reason": "Deep-fried breaded cheese with boiled potatoes and tartar sauce."
   },
   {
    "restaurant": "FOOD GARDEN",
@@ -110,19 +110,9 @@
    "weight": "250g",
    "category": "Denné menu",
    "price": "8.40€",
-   "protein_g": 19,
-   "kcal": 590,
-   "reason": "Potato dumplings with smoked meat filling, stewed sauerkraut, and bacon fat."
-  },
-  {
-   "restaurant": "OTTO",
-   "name": "Hlivový paprikáš",
-   "weight": "",
-   "category": "",
-   "price": "",
-   "protein_g": 13,
-   "kcal": 490,
-   "reason": "Oyster mushroom stew in sour cream paprika sauce with side pasta."
+   "protein_g": 20,
+   "kcal": 580,
+   "reason": "Potato dumplings with smoked meat, sauerkraut, and bacon garnish."
   },
   {
    "restaurant": "FOOD GARDEN",
@@ -130,9 +120,19 @@
    "weight": "170g",
    "category": "Denné menu",
    "price": "8.00€",
-   "protein_g": 13,
-   "kcal": 510,
-   "reason": "Fried vegetable patty with boiled potatoes and a creamy dressing."
+   "protein_g": 14,
+   "kcal": 490,
+   "reason": "Breaded vegetable patties with boiled potatoes and creamy dip."
+  },
+  {
+   "restaurant": "OTTO",
+   "name": "Hlivový paprikáš",
+   "weight": "",
+   "category": "",
+   "price": "",
+   "protein_g": 12,
+   "kcal": 480,
+   "reason": "Oyster mushroom paprikash in creamy paprika sauce with side."
   },
   {
    "restaurant": "WERK",
@@ -140,9 +140,9 @@
    "weight": "300 g",
    "category": "MEALS",
    "price": "",
-   "protein_g": 11,
-   "kcal": 430,
-   "reason": "Vegetarian dish with mashed potatoes, curry sauce, and protein from seeds."
+   "protein_g": 10,
+   "kcal": 480,
+   "reason": "Vegetable base with rich potato puree, curry sauce, and seeds."
   },
   {
    "restaurant": "OTTO",
@@ -152,7 +152,7 @@
    "price": "",
    "protein_g": 4,
    "kcal": 180,
-   "reason": "Creamy pureed carrot soup with cream or butter."
+   "reason": "Creamy pureed carrot soup finished with dairy or oil."
   }
  ],
  "warnings": [
