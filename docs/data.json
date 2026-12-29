@@ -1,160 +1,169 @@
 {
- "date": "2026-12-28",
- "day_label": "Pondelok 28.12.2026",
- "generated_at": "11:31",
- "method": "AI (Groq)",
+ "date": "2026-12-29",
+ "day_label": "Utorok 29.12.2026",
+ "generated_at": "10:45",
+ "method": "AI (Gemini via Google AI)",
  "dishes": [
   {
+   "restaurant": "FOOD GARDEN",
+   "name": "Kuracie prsia na provensálskej omáčke, ryža",
+   "weight": "150g",
+   "category": "Denné menu",
+   "price": "8.60€",
+   "protein_g": 38,
+   "kcal": 580,
+   "reason": "150g chicken breast in herbal sauce served with steamed rice."
+  },
+  {
+   "restaurant": "OTTO",
+   "name": "Bravčový rezeň",
+   "weight": "",
+   "category": "",
+   "price": "",
+   "protein_g": 38,
+   "kcal": 760,
+   "reason": "Breaded, fried pork cutlet with a standard side of potatoes."
+  },
+  {
    "restaurant": "WERK",
-   "name": "trhané hovädzie plece, jazmínová ryža, vajce, mrkvové kimchi",
+   "name": "pečené kačacie stehná, žemľová knedľa, červená kapusta",
    "weight": "350 g",
    "category": "",
    "price": "",
-   "protein_g": 46,
-   "kcal": 550,
-   "reason": "Beef, rice, egg high protein, moderate calories"
+   "protein_g": 38,
+   "kcal": 820,
+   "reason": "Rich roast duck leg with bread dumplings and sweet red cabbage."
   },
   {
-   "restaurant": "ST.GERMAIN",
-   "name": "St.Germain Pastrami sendvič",
-   "weight": "300 g",
-   "category": "",
-   "price": "14,49 €",
-   "protein_g": 44,
-   "kcal": 600,
-   "reason": "Pastrami sandwich, meat and bread heavy"
-  },
-  {
-   "restaurant": "ST.GERMAIN",
-   "name": "Rozpečený kozí syr",
-   "weight": "270 g",
-   "category": "",
-   "price": "10,89 €",
-   "protein_g": 40,
-   "kcal": 800,
-   "reason": "Baked goat cheese rich in protein and fat"
-  },
-  {
-   "restaurant": "FOOD GARDEN",
-   "name": "Kurací steak na krémovej horčicovej omáčke, ryža",
-   "weight": "150g",
-   "category": "Denné menu",
-   "price": "8.60€",
-   "protein_g": 25,
-   "kcal": 230,
-   "reason": "Chicken steak with creamy sauce and rice"
-  },
-  {
-   "restaurant": "OTTO",
-   "name": "Boloňské tagliatelle",
+   "restaurant": "APOLKA",
+   "name": "Cézar šalát s grilovanými kuracími prsiami a krutónmi z kváskového chleba",
    "weight": "",
-   "category": "",
+   "category": "Hlavné Jedlo",
    "price": "",
-   "protein_g": 25,
-   "kcal": 500,
-   "reason": "Tagliatelle Bolognese, meat sauce protein"
+   "protein_g": 37,
+   "kcal": 540,
+   "reason": "Grilled chicken breast, parmesan, croutons, and Caesar dressing over greens."
   },
   {
    "restaurant": "FOOD GARDEN",
-   "name": "Kurací steak na krémovej horčicovej omáčke, dusená zelenina",
+   "name": "Kuracie prsia na provensálskej omáčke, čerstvá zelenina",
    "weight": "150g",
    "category": "Denné menu",
    "price": "8.60€",
-   "protein_g": 24,
-   "kcal": 210,
-   "reason": "Same steak, veg side lowers calories"
+   "protein_g": 36,
+   "kcal": 380,
+   "reason": "150g lean chicken breast with sauce and low-calorie fresh vegetable salad."
   },
   {
    "restaurant": "KOLKOVNA",
-   "name": "Kurací perkelt s cestovinou a kyslou uhorkou 150 g",
+   "name": "Hovädzie Chilli con carne s opekanou ryžou 150 g",
    "weight": "150 g",
    "category": "Jedlo dňa č.1",
    "price": "",
-   "protein_g": 24,
-   "kcal": 280,
-   "reason": "Chicken perkelt with pasta, modest protein"
+   "protein_g": 36,
+   "kcal": 680,
+   "reason": "150g beef chili with beans paired with fried rice."
   },
   {
    "restaurant": "FOOD GARDEN",
-   "name": "Bravčový rezeň vyprážaný v corn flakes, zemiaky",
+   "name": "Bravčový perkelt, kolienka",
    "weight": "150g",
    "category": "Denné menu",
    "price": "8.40€",
-   "protein_g": 23,
-   "kcal": 300,
-   "reason": "Pork cutlet breaded, potatoes moderate calories"
+   "protein_g": 34,
+   "kcal": 660,
+   "reason": "Pork stew in paprika sauce served with a portion of pasta."
   },
   {
-   "restaurant": "FOOD GARDEN",
-   "name": "Luskový prívarok na kyslo, varené vajíčko, varené zemiaky",
-   "weight": "300g",
-   "category": "Denné menu",
-   "price": "8.00€",
-   "protein_g": 20,
-   "kcal": 350,
-   "reason": "Bean stew with egg and potatoes"
+   "restaurant": "ST.GERMAIN",
+   "name": "Cézar wrap",
+   "weight": "350 g",
+   "category": "",
+   "price": "11,49 €",
+   "protein_g": 32,
+   "kcal": 650,
+   "reason": "Flour tortilla with chicken, parmesan, lettuce, and rich Caesar dressing."
+  },
+  {
+   "restaurant": "ST.GERMAIN",
+   "name": "Lososový Croque Monsieur 280 g",
+   "weight": "280 g",
+   "category": "",
+   "price": "11,49 €",
+   "protein_g": 28,
+   "kcal": 630,
+   "reason": "Baked toast with salmon, béchamel sauce, and melted cheese."
   },
   {
    "restaurant": "KOLKOVNA",
-   "name": "Zemiakový prívarok s klobásou a chlebom 250 g",
-   "weight": "250 g",
+   "name": "Vyprážaný syr s varenými zemiakmi a tatárskou omáčkou 120 g",
+   "weight": "120 g",
    "category": "Jedlo dňa č.2",
    "price": "",
-   "protein_g": 17,
-   "kcal": 440,
-   "reason": "Sausage, potatoes, bread dense calories"
-  },
-  {
-   "restaurant": "OTTO",
-   "name": "Šošovicový prívarok",
-   "weight": "",
-   "category": "",
-   "price": "",
-   "protein_g": 15,
-   "kcal": 300,
-   "reason": "Lentil stew, good protein, moderate calories"
-  },
-  {
-   "restaurant": "OTTO",
-   "name": "Hrášková s haluškami",
-   "weight": "",
-   "category": "",
-   "price": "",
-   "protein_g": 12,
-   "kcal": 250,
-   "reason": "Pea soup with halušky, protein from peas"
-  },
-  {
-   "restaurant": "WERK",
-   "name": "grilovaná marinovaná cuketa, šalát z pšeničného bulguru, paradajky,petržlenová vňať, feta dressing",
-   "weight": "300 g",
-   "category": "MEALS",
-   "price": "",
-   "protein_g": 8,
-   "kcal": 250,
-   "reason": "Veg plate, bulgur, feta moderate protein"
+   "protein_g": 24,
+   "kcal": 740,
+   "reason": "120g fried breaded cheese with boiled potatoes and creamy tartar sauce."
   },
   {
    "restaurant": "FOOD GARDEN",
-   "name": "Zemiakové pirohy plnené džemom, sladká posýpka, maslo",
+   "name": "Guľky plnené údeným mäsom, dusená kyslá kapusta, slaninka",
    "weight": "250g",
    "category": "Denné menu",
    "price": "8.40€",
-   "protein_g": 3,
-   "kcal": 350,
-   "reason": "Sweet potato dumplings, mostly carbs"
+   "protein_g": 19,
+   "kcal": 590,
+   "reason": "Potato dumplings with smoked meat filling, stewed sauerkraut, and bacon fat."
+  },
+  {
+   "restaurant": "OTTO",
+   "name": "Hlivový paprikáš",
+   "weight": "",
+   "category": "",
+   "price": "",
+   "protein_g": 13,
+   "kcal": 490,
+   "reason": "Oyster mushroom stew in sour cream paprika sauce with side pasta."
+  },
+  {
+   "restaurant": "FOOD GARDEN",
+   "name": "Domáci zeleninový karbonátok, varené zemiaky, dresing",
+   "weight": "170g",
+   "category": "Denné menu",
+   "price": "8.00€",
+   "protein_g": 13,
+   "kcal": 510,
+   "reason": "Fried vegetable patty with boiled potatoes and a creamy dressing."
+  },
+  {
+   "restaurant": "WERK",
+   "name": "pečená brokolica, zemiakové pyré, curry omáčka,tekvicové semiačka",
+   "weight": "300 g",
+   "category": "MEALS",
+   "price": "",
+   "protein_g": 11,
+   "kcal": 430,
+   "reason": "Vegetarian dish with mashed potatoes, curry sauce, and protein from seeds."
+  },
+  {
+   "restaurant": "OTTO",
+   "name": "Mrkvový krém",
+   "weight": "",
+   "category": "",
+   "price": "",
+   "protein_g": 4,
+   "kcal": 180,
+   "reason": "Creamy pureed carrot soup with cream or butter."
   }
  ],
  "warnings": [
-  "PICKNICK: no dishes found for Pondelok",
+  "PICKNICK: no dishes found for Utorok",
   "MINT: menu PDF covers 21.12.–25.12.2026",
   "couldn't read FAJNE JEDLO today (ValueError)",
   "couldn't read DOCK7 today (ValueError)",
   "couldn't read NOSTALGIA today (ValueError)",
   "couldn't read MESTIANSKY PIVOVAR today (HTTPError)",
   "SESTKA: still shows PIATOK 18. 12. 2026",
-  "APOLKA: today's day is not in the menu PDF",
-  "UMAMI: no dishes found for Pondelok",
+  "UMAMI: no dishes found for Utorok",
   "LUCA: no 'Obedové menu' category on the page"
  ]
 }
