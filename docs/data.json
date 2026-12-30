@@ -1,28 +1,18 @@
 {
  "date": "2026-12-30",
  "day_label": "Streda 30.12.2026",
- "generated_at": "10:45",
- "method": "AI (Groq)",
+ "generated_at": "11:31",
+ "method": "AI (Gemini via Google AI)",
  "dishes": [
-  {
-   "restaurant": "WERK",
-   "name": "grilované kuracie stehná na citrónoch, pečené zemiaky, medová cibuľa, rozmarín",
-   "weight": "350 g",
-   "category": "",
-   "price": "",
-   "protein_g": 30,
-   "kcal": 550,
-   "reason": "Chicken thigh + potatoes, high protein"
-  },
   {
    "restaurant": "APOLKA",
    "name": "Bravčová panenka v bylinkovej kruste, mladé zemiaky na masle, korenistá omáčka",
    "weight": "",
    "category": "Hlavné Jedlo",
    "price": "",
-   "protein_g": 28,
-   "kcal": 500,
-   "reason": "Pork tenderloin, potatoes, sauce"
+   "protein_g": 38,
+   "kcal": 620,
+   "reason": "Lean pork tenderloin with herb crust, buttered potatoes, and sauce."
   },
   {
    "restaurant": "FOOD GARDEN",
@@ -30,9 +20,19 @@
    "weight": "150g",
    "category": "Denné menu",
    "price": "8.90€",
-   "protein_g": 25,
-   "kcal": 380,
-   "reason": "Pork, beans, bacon, rice"
+   "protein_g": 38,
+   "kcal": 620,
+   "reason": "Pork tenderloin served with bacon green beans and steamed rice."
+  },
+  {
+   "restaurant": "WERK",
+   "name": "grilované kuracie stehná na citrónoch, pečené zemiaky, medová cibuľa, rozmarín",
+   "weight": "350 g",
+   "category": "",
+   "price": "",
+   "protein_g": 38,
+   "kcal": 650,
+   "reason": "Roasted chicken thighs with roasted potatoes and caramelized honey onions."
   },
   {
    "restaurant": "FOOD GARDEN",
@@ -40,59 +40,9 @@
    "weight": "130g",
    "category": "Denné menu",
    "price": "8.40€",
-   "protein_g": 22,
-   "kcal": 420,
-   "reason": "Pork schnitzel, cheese, potatoes"
-  },
-  {
-   "restaurant": "FOOD GARDEN",
-   "name": "Kuracia tikka massala, jazmínová ryža",
-   "weight": "150g",
-   "category": "Denné menu",
-   "price": "8.60€",
-   "protein_g": 20,
-   "kcal": 350,
-   "reason": "Chicken tikka masala with rice"
-  },
-  {
-   "restaurant": "KOLKOVNA",
-   "name": "Granatiersky pochod s kyslou uhorkou 250 g",
-   "weight": "250 g",
-   "category": "Jedlo dňa č.2",
-   "price": "",
-   "protein_g": 20,
-   "kcal": 400,
-   "reason": "Pork roast with pickles, solid protein"
-  },
-  {
-   "restaurant": "OTTO",
-   "name": "Brunchu do 15:00",
-   "weight": "",
-   "category": "",
-   "price": "",
-   "protein_g": 20,
-   "kcal": 500,
-   "reason": "Typical brunch plate"
-  },
-  {
-   "restaurant": "FOOD GARDEN",
-   "name": "Kuracia tikka massala, čerstvá zelenina",
-   "weight": "150g",
-   "category": "Denné menu",
-   "price": "8.60€",
-   "protein_g": 18,
-   "kcal": 300,
-   "reason": "Chicken tikka masala with veg"
-  },
-  {
-   "restaurant": "ST.GERMAIN",
-   "name": "Čerstvé linquine s červeným pestom",
-   "weight": "300 g",
-   "category": "",
-   "price": "11,49 €",
-   "protein_g": 18,
-   "kcal": 380,
-   "reason": "Lentils with pesto, good protein"
+   "protein_g": 36,
+   "kcal": 850,
+   "reason": "Fried potato-battered pork cutlet topped with melted cheese and potatoes."
   },
   {
    "restaurant": "KOLKOVNA",
@@ -100,9 +50,29 @@
    "weight": "150 g",
    "category": "Jedlo dňa č.1",
    "price": "",
-   "protein_g": 15,
-   "kcal": 300,
-   "reason": "Goulash with dumpling, modest protein"
+   "protein_g": 32,
+   "kcal": 750,
+   "reason": "Pork and sauerkraut stew in cream sauce with steamed dumplings."
+  },
+  {
+   "restaurant": "FOOD GARDEN",
+   "name": "Kuracia tikka massala, jazmínová ryža",
+   "weight": "150g",
+   "category": "Denné menu",
+   "price": "8.60€",
+   "protein_g": 30,
+   "kcal": 680,
+   "reason": "Chicken tikka masala in spiced creamy sauce with jasmine rice."
+  },
+  {
+   "restaurant": "FOOD GARDEN",
+   "name": "Kuracia tikka massala, čerstvá zelenina",
+   "weight": "150g",
+   "category": "Denné menu",
+   "price": "8.60€",
+   "protein_g": 28,
+   "kcal": 420,
+   "reason": "Chicken tikka masala served with fresh salad instead of rice."
   },
   {
    "restaurant": "ST.GERMAIN",
@@ -110,19 +80,19 @@
    "weight": "320 g",
    "category": "",
    "price": "11,49 €",
-   "protein_g": 12,
-   "kcal": 450,
-   "reason": "Stuffed pancakes, some cheese protein"
+   "protein_g": 26,
+   "kcal": 650,
+   "reason": "Savory crepes filled with minced meat in creamy paprika sauce."
   },
   {
-   "restaurant": "FOOD GARDEN",
-   "name": "Tekvicové halušky, smotanová omáčka s bylinkami, cibuľka",
-   "weight": "350g",
-   "category": "Denné menu",
-   "price": "8.00€",
-   "protein_g": 10,
-   "kcal": 420,
-   "reason": "Pumpkin dumplings, cream sauce"
+   "restaurant": "OTTO",
+   "name": "Brunchu do 15:00",
+   "weight": "",
+   "category": "",
+   "price": "",
+   "protein_g": 18,
+   "kcal": 520,
+   "reason": "Typical cafe brunch dish such as eggs on sourdough bread."
   },
   {
    "restaurant": "WERK",
@@ -130,9 +100,39 @@
    "weight": "300 g",
    "category": "MEALS",
    "price": "",
-   "protein_g": 5,
-   "kcal": 350,
-   "reason": "Gnocchi, veg, cheese moderate protein"
+   "protein_g": 14,
+   "kcal": 580,
+   "reason": "Potato gnocchi in sage butter with vegetables and pecorino cheese."
+  },
+  {
+   "restaurant": "ST.GERMAIN",
+   "name": "Čerstvé linquine s červeným pestom",
+   "weight": "300 g",
+   "category": "",
+   "price": "11,49 €",
+   "protein_g": 14,
+   "kcal": 620,
+   "reason": "Fresh pasta tossed with oil-rich sun-dried tomato and nut pesto."
+  },
+  {
+   "restaurant": "FOOD GARDEN",
+   "name": "Tekvicové halušky, smotanová omáčka s bylinkami, cibuľka",
+   "weight": "350g",
+   "category": "Denné menu",
+   "price": "8.00€",
+   "protein_g": 12,
+   "kcal": 670,
+   "reason": "Pumpkin dumplings tossed in heavy cream sauce with fried onions."
+  },
+  {
+   "restaurant": "KOLKOVNA",
+   "name": "Granatiersky pochod s kyslou uhorkou 250 g",
+   "weight": "250 g",
+   "category": "Jedlo dňa č.2",
+   "price": "",
+   "protein_g": 10,
+   "kcal": 480,
+   "reason": "Traditional pasta and potato dish prepared with onions and lard."
   }
  ],
  "warnings": [
