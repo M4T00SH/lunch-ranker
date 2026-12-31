@@ -1,28 +1,28 @@
 {
  "date": "2026-12-31",
  "day_label": "Štvrtok 31.12.2026",
- "generated_at": "10:45",
+ "generated_at": "11:30",
  "method": "AI (Gemini via Google AI)",
  "dishes": [
-  {
-   "restaurant": "ST.GERMAIN",
-   "name": "Pulled Pork",
-   "weight": "300 g",
-   "category": "",
-   "price": "11,49 €",
-   "protein_g": 38,
-   "kcal": 750,
-   "reason": "Slow-cooked pulled pork portion, rich in fat and protein."
-  },
   {
    "restaurant": "APOLKA",
    "name": "Hovädzie po znojemsky, tarhoňa, nakladané uhorky",
    "weight": "",
    "category": "Hlavné Jedlo",
    "price": "",
-   "protein_g": 35,
-   "kcal": 680,
-   "reason": "Braised beef in pickle sauce with tarhonya pasta side."
+   "protein_g": 38,
+   "kcal": 720,
+   "reason": "Braised beef in pickle gravy with tarhoňa pasta side."
+  },
+  {
+   "restaurant": "ST.GERMAIN",
+   "name": "Pulled Pork",
+   "weight": "300 g",
+   "category": "",
+   "price": "11,49 €",
+   "protein_g": 36,
+   "kcal": 700,
+   "reason": "300g portion of slow-cooked pulled pork with sauce."
   },
   {
    "restaurant": "FOOD GARDEN",
@@ -30,9 +30,9 @@
    "weight": "280g",
    "category": "Denné menu",
    "price": "8.40€",
-   "protein_g": 34,
+   "protein_g": 33,
    "kcal": 640,
-   "reason": "Roasted chicken leg served with steamed rice and side salad."
+   "reason": "Roast chicken leg served with steamed rice and side salad."
   },
   {
    "restaurant": "FOOD GARDEN",
@@ -40,9 +40,9 @@
    "weight": "280g",
    "category": "Denné menu",
    "price": "8.40€",
-   "protein_g": 32,
+   "protein_g": 31,
    "kcal": 430,
-   "reason": "Roasted chicken leg served with low-calorie fresh vegetables."
+   "reason": "Roast chicken leg paired with low-calorie fresh vegetable salad."
   },
   {
    "restaurant": "FOOD GARDEN",
@@ -50,9 +50,9 @@
    "weight": "150g",
    "category": "Denné menu",
    "price": "8.40€",
-   "protein_g": 26,
-   "kcal": 590,
-   "reason": "Pork ragout in Spanish style with white rice side."
+   "protein_g": 30,
+   "kcal": 650,
+   "reason": "150g Spanish-style pork ragout served with steamed white rice."
   },
   {
    "restaurant": "FOOD GARDEN",
@@ -61,8 +61,8 @@
    "category": "Denné menu",
    "price": "8.40€",
    "protein_g": 22,
-   "kcal": 780,
-   "reason": "Fried Camembert-style cheese with boiled potatoes and tartar sauce."
+   "kcal": 850,
+   "reason": "Deep-fried Camembert with boiled potatoes and creamy tartar sauce."
   },
   {
    "restaurant": "FOOD GARDEN",
@@ -72,7 +72,7 @@
    "price": "8.40€",
    "protein_g": 12,
    "kcal": 560,
-   "reason": "Sweet shredded pancake with raisins, jam, and berry sauce."
+   "reason": "Sweet shredded pancake with raisins, fruit jam, and berry sauce."
   },
   {
    "restaurant": "ST.GERMAIN",
@@ -82,7 +82,7 @@
    "price": "9,99 €",
    "protein_g": 8,
    "kcal": 480,
-   "reason": "Crepes prepared with sweet orange-almond butter."
+   "reason": "Flambéed crepes with rich orange-almond butter."
   },
   {
    "restaurant": "KOLKOVNA",
