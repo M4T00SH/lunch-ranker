@@ -1,149 +1,119 @@
 {
- "date": "2026-12-30",
- "day_label": "Streda 30.12.2026",
- "generated_at": "11:31",
+ "date": "2026-12-31",
+ "day_label": "Štvrtok 31.12.2026",
+ "generated_at": "10:45",
  "method": "AI (Gemini via Google AI)",
  "dishes": [
   {
+   "restaurant": "ST.GERMAIN",
+   "name": "Pulled Pork",
+   "weight": "300 g",
+   "category": "",
+   "price": "11,49 €",
+   "protein_g": 38,
+   "kcal": 750,
+   "reason": "Slow-cooked pulled pork portion, rich in fat and protein."
+  },
+  {
    "restaurant": "APOLKA",
-   "name": "Bravčová panenka v bylinkovej kruste, mladé zemiaky na masle, korenistá omáčka",
+   "name": "Hovädzie po znojemsky, tarhoňa, nakladané uhorky",
    "weight": "",
    "category": "Hlavné Jedlo",
    "price": "",
-   "protein_g": 38,
-   "kcal": 620,
-   "reason": "Lean pork tenderloin with herb crust, buttered potatoes, and sauce."
+   "protein_g": 35,
+   "kcal": 680,
+   "reason": "Braised beef in pickle sauce with tarhonya pasta side."
   },
   {
    "restaurant": "FOOD GARDEN",
-   "name": "Bravčová panenka, fazuľkové lusky so slaninkou, ryža",
-   "weight": "150g",
-   "category": "Denné menu",
-   "price": "8.90€",
-   "protein_g": 38,
-   "kcal": 620,
-   "reason": "Pork tenderloin served with bacon green beans and steamed rice."
-  },
-  {
-   "restaurant": "WERK",
-   "name": "grilované kuracie stehná na citrónoch, pečené zemiaky, medová cibuľa, rozmarín",
-   "weight": "350 g",
-   "category": "",
-   "price": "",
-   "protein_g": 38,
-   "kcal": 650,
-   "reason": "Roasted chicken thighs with roasted potatoes and caramelized honey onions."
-  },
-  {
-   "restaurant": "FOOD GARDEN",
-   "name": "Bravčový rezeň Černohorský, syr, zemiaky",
-   "weight": "130g",
+   "name": "Pečené kuracie stehno, dusená ryža, šalát",
+   "weight": "280g",
    "category": "Denné menu",
    "price": "8.40€",
-   "protein_g": 36,
-   "kcal": 850,
-   "reason": "Fried potato-battered pork cutlet topped with melted cheese and potatoes."
+   "protein_g": 34,
+   "kcal": 640,
+   "reason": "Roasted chicken leg served with steamed rice and side salad."
   },
   {
-   "restaurant": "KOLKOVNA",
-   "name": "Segedínsky guláš s domácou parenou knedlou 150 g",
-   "weight": "150 g",
-   "category": "Jedlo dňa č.1",
-   "price": "",
+   "restaurant": "FOOD GARDEN",
+   "name": "Pečené kuracie stehno, čerstvá zelenina",
+   "weight": "280g",
+   "category": "Denné menu",
+   "price": "8.40€",
    "protein_g": 32,
-   "kcal": 750,
-   "reason": "Pork and sauerkraut stew in cream sauce with steamed dumplings."
+   "kcal": 430,
+   "reason": "Roasted chicken leg served with low-calorie fresh vegetables."
   },
   {
    "restaurant": "FOOD GARDEN",
-   "name": "Kuracia tikka massala, jazmínová ryža",
+   "name": "Bravčové ragú na španielsky spôsob, ryža",
    "weight": "150g",
    "category": "Denné menu",
-   "price": "8.60€",
-   "protein_g": 30,
-   "kcal": 680,
-   "reason": "Chicken tikka masala in spiced creamy sauce with jasmine rice."
+   "price": "8.40€",
+   "protein_g": 26,
+   "kcal": 590,
+   "reason": "Pork ragout in Spanish style with white rice side."
   },
   {
    "restaurant": "FOOD GARDEN",
-   "name": "Kuracia tikka massala, čerstvá zelenina",
-   "weight": "150g",
+   "name": "Vyprážaný Encián, varené zemiaky, tatárska omáčka",
+   "weight": "120g",
    "category": "Denné menu",
-   "price": "8.60€",
-   "protein_g": 28,
-   "kcal": 420,
-   "reason": "Chicken tikka masala served with fresh salad instead of rice."
+   "price": "8.40€",
+   "protein_g": 22,
+   "kcal": 780,
+   "reason": "Fried Camembert-style cheese with boiled potatoes and tartar sauce."
+  },
+  {
+   "restaurant": "FOOD GARDEN",
+   "name": "Sladký trhanec s hrozienkami, džem, omáčka z lesným ovocím",
+   "weight": "250g",
+   "category": "Denné menu",
+   "price": "8.40€",
+   "protein_g": 12,
+   "kcal": 560,
+   "reason": "Sweet shredded pancake with raisins, jam, and berry sauce."
   },
   {
    "restaurant": "ST.GERMAIN",
-   "name": "Hortobádske palacinky",
-   "weight": "320 g",
+   "name": "Flambované palacinky na pomarančovo-mandľovom masle",
+   "weight": "180 g",
    "category": "",
-   "price": "11,49 €",
-   "protein_g": 26,
-   "kcal": 650,
-   "reason": "Savory crepes filled with minced meat in creamy paprika sauce."
+   "price": "9,99 €",
+   "protein_g": 8,
+   "kcal": 480,
+   "reason": "Crepes prepared with sweet orange-almond butter."
   },
   {
-   "restaurant": "OTTO",
-   "name": "Brunchu do 15:00",
+   "restaurant": "KOLKOVNA",
+   "name": "Na tento deň nemáme žiadne obedové menu.",
    "weight": "",
    "category": "",
    "price": "",
-   "protein_g": 18,
-   "kcal": 520,
-   "reason": "Typical cafe brunch dish such as eggs on sourdough bread."
+   "protein_g": 0,
+   "kcal": 0,
+   "reason": "No menu available for this day."
   },
   {
-   "restaurant": "WERK",
-   "name": "zemiakové gnocchi, hrášok, cuketa, špenát,šalviové maslo, pecorino syr",
-   "weight": "300 g",
-   "category": "MEALS",
-   "price": "",
-   "protein_g": 14,
-   "kcal": 580,
-   "reason": "Potato gnocchi in sage butter with vegetables and pecorino cheese."
-  },
-  {
-   "restaurant": "ST.GERMAIN",
-   "name": "Čerstvé linquine s červeným pestom",
-   "weight": "300 g",
+   "restaurant": "OTTO",
+   "name": "zatvorené",
+   "weight": "",
    "category": "",
-   "price": "11,49 €",
-   "protein_g": 14,
-   "kcal": 620,
-   "reason": "Fresh pasta tossed with oil-rich sun-dried tomato and nut pesto."
-  },
-  {
-   "restaurant": "FOOD GARDEN",
-   "name": "Tekvicové halušky, smotanová omáčka s bylinkami, cibuľka",
-   "weight": "350g",
-   "category": "Denné menu",
-   "price": "8.00€",
-   "protein_g": 12,
-   "kcal": 670,
-   "reason": "Pumpkin dumplings tossed in heavy cream sauce with fried onions."
-  },
-  {
-   "restaurant": "KOLKOVNA",
-   "name": "Granatiersky pochod s kyslou uhorkou 250 g",
-   "weight": "250 g",
-   "category": "Jedlo dňa č.2",
    "price": "",
-   "protein_g": 10,
-   "kcal": 480,
-   "reason": "Traditional pasta and potato dish prepared with onions and lard."
+   "protein_g": 0,
+   "kcal": 0,
+   "reason": "Restaurant is closed."
   }
  ],
  "warnings": [
-  "PICKNICK: no dishes found for Streda",
+  "PICKNICK: no dishes found for Štvrtok",
   "MINT: menu PDF covers 21.12.–25.12.2026",
-  "couldn't read FAJNE JEDLO today (ValueError)",
+  "couldn't read FAJNE JEDLO today (HTTPError)",
   "couldn't read DOCK7 today (ValueError)",
   "couldn't read NOSTALGIA today (ValueError)",
   "couldn't read MESTIANSKY PIVOVAR today (HTTPError)",
   "SESTKA: still shows Piatok 18.12.2026",
-  "UMAMI: no dishes found for Streda",
+  "UMAMI: no dishes found for Štvrtok",
   "LUCA: no 'Obedové menu' category on the page"
  ]
 }
