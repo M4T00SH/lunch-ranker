@@ -1,19 +1,9 @@
 {
  "date": "2027-01-01",
  "day_label": "Piatok 01.01.2027",
- "generated_at": "10:45",
+ "generated_at": "11:30",
  "method": "AI (Gemini via Google AI)",
  "dishes": [
-  {
-   "restaurant": "APOLKA",
-   "name": "Pomaly pečená krkovička, dusená biela kapusta na karameli, zemiaková knedľa",
-   "weight": "",
-   "category": "Hlavné Jedlo",
-   "price": "",
-   "protein_g": 42,
-   "kcal": 850,
-   "reason": "Slow-roasted fatty pork collar with potato dumplings and cabbage."
-  },
   {
    "restaurant": "ST.GERMAIN",
    "name": "Teľacie líčka na červenom víne",
@@ -22,7 +12,17 @@
    "price": "16,99 €",
    "protein_g": 38,
    "kcal": 650,
-   "reason": "Braised veal cheeks with rich sauce and potato puree."
+   "reason": "Braised veal cheeks in wine sauce typically served with mashed potatoes."
+  },
+  {
+   "restaurant": "APOLKA",
+   "name": "Pomaly pečená krkovička, dusená biela kapusta na karameli, zemiaková knedľa",
+   "weight": "",
+   "category": "Hlavné Jedlo",
+   "price": "",
+   "protein_g": 36,
+   "kcal": 820,
+   "reason": "Roasted pork neck with caramelized cabbage and hearty potato dumplings."
   },
   {
    "restaurant": "ST.GERMAIN",
@@ -31,8 +31,8 @@
    "category": "",
    "price": "11,49 €",
    "protein_g": 32,
-   "kcal": 750,
-   "reason": "Baked sandwich with salmon, rich bechamel, and melted cheese."
+   "kcal": 720,
+   "reason": "Baked sandwich with salmon, melted cheese, and rich bechamel sauce."
   },
   {
    "restaurant": "KOLKOVNA",
@@ -42,7 +42,7 @@
    "price": "",
    "protein_g": 0,
    "kcal": 0,
-   "reason": "Not a food item, restaurant has no menu."
+   "reason": "No menu available for this day."
   },
   {
    "restaurant": "OTTO",
@@ -52,7 +52,7 @@
    "price": "",
    "protein_g": 0,
    "kcal": 0,
-   "reason": "Restaurant is closed, no food served."
+   "reason": "Restaurant is closed."
   }
  ],
  "warnings": [
