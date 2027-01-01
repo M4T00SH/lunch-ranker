@@ -1,88 +1,38 @@
 {
- "date": "2026-12-31",
- "day_label": "Štvrtok 31.12.2026",
- "generated_at": "11:30",
+ "date": "2027-01-01",
+ "day_label": "Piatok 01.01.2027",
+ "generated_at": "10:45",
  "method": "AI (Gemini via Google AI)",
  "dishes": [
   {
    "restaurant": "APOLKA",
-   "name": "Hovädzie po znojemsky, tarhoňa, nakladané uhorky",
+   "name": "Pomaly pečená krkovička, dusená biela kapusta na karameli, zemiaková knedľa",
    "weight": "",
    "category": "Hlavné Jedlo",
    "price": "",
-   "protein_g": 38,
-   "kcal": 720,
-   "reason": "Braised beef in pickle gravy with tarhoňa pasta side."
+   "protein_g": 42,
+   "kcal": 850,
+   "reason": "Slow-roasted fatty pork collar with potato dumplings and cabbage."
   },
   {
    "restaurant": "ST.GERMAIN",
-   "name": "Pulled Pork",
-   "weight": "300 g",
+   "name": "Teľacie líčka na červenom víne",
+   "weight": "350 g",
+   "category": "",
+   "price": "16,99 €",
+   "protein_g": 38,
+   "kcal": 650,
+   "reason": "Braised veal cheeks with rich sauce and potato puree."
+  },
+  {
+   "restaurant": "ST.GERMAIN",
+   "name": "Lososový Croque Monsieur",
+   "weight": "280 g",
    "category": "",
    "price": "11,49 €",
-   "protein_g": 36,
-   "kcal": 700,
-   "reason": "300g portion of slow-cooked pulled pork with sauce."
-  },
-  {
-   "restaurant": "FOOD GARDEN",
-   "name": "Pečené kuracie stehno, dusená ryža, šalát",
-   "weight": "280g",
-   "category": "Denné menu",
-   "price": "8.40€",
-   "protein_g": 33,
-   "kcal": 640,
-   "reason": "Roast chicken leg served with steamed rice and side salad."
-  },
-  {
-   "restaurant": "FOOD GARDEN",
-   "name": "Pečené kuracie stehno, čerstvá zelenina",
-   "weight": "280g",
-   "category": "Denné menu",
-   "price": "8.40€",
-   "protein_g": 31,
-   "kcal": 430,
-   "reason": "Roast chicken leg paired with low-calorie fresh vegetable salad."
-  },
-  {
-   "restaurant": "FOOD GARDEN",
-   "name": "Bravčové ragú na španielsky spôsob, ryža",
-   "weight": "150g",
-   "category": "Denné menu",
-   "price": "8.40€",
-   "protein_g": 30,
-   "kcal": 650,
-   "reason": "150g Spanish-style pork ragout served with steamed white rice."
-  },
-  {
-   "restaurant": "FOOD GARDEN",
-   "name": "Vyprážaný Encián, varené zemiaky, tatárska omáčka",
-   "weight": "120g",
-   "category": "Denné menu",
-   "price": "8.40€",
-   "protein_g": 22,
-   "kcal": 850,
-   "reason": "Deep-fried Camembert with boiled potatoes and creamy tartar sauce."
-  },
-  {
-   "restaurant": "FOOD GARDEN",
-   "name": "Sladký trhanec s hrozienkami, džem, omáčka z lesným ovocím",
-   "weight": "250g",
-   "category": "Denné menu",
-   "price": "8.40€",
-   "protein_g": 12,
-   "kcal": 560,
-   "reason": "Sweet shredded pancake with raisins, fruit jam, and berry sauce."
-  },
-  {
-   "restaurant": "ST.GERMAIN",
-   "name": "Flambované palacinky na pomarančovo-mandľovom masle",
-   "weight": "180 g",
-   "category": "",
-   "price": "9,99 €",
-   "protein_g": 8,
-   "kcal": 480,
-   "reason": "Flambéed crepes with rich orange-almond butter."
+   "protein_g": 32,
+   "kcal": 750,
+   "reason": "Baked sandwich with salmon, rich bechamel, and melted cheese."
   },
   {
    "restaurant": "KOLKOVNA",
@@ -92,7 +42,7 @@
    "price": "",
    "protein_g": 0,
    "kcal": 0,
-   "reason": "No menu available for this day."
+   "reason": "Not a food item, restaurant has no menu."
   },
   {
    "restaurant": "OTTO",
@@ -102,18 +52,19 @@
    "price": "",
    "protein_g": 0,
    "kcal": 0,
-   "reason": "Restaurant is closed."
+   "reason": "Restaurant is closed, no food served."
   }
  ],
  "warnings": [
-  "PICKNICK: no dishes found for Štvrtok",
+  "PICKNICK: no dishes found for Piatok",
   "MINT: menu PDF covers 21.12.–25.12.2026",
   "couldn't read FAJNE JEDLO today (HTTPError)",
   "couldn't read DOCK7 today (ValueError)",
   "couldn't read NOSTALGIA today (ValueError)",
   "couldn't read MESTIANSKY PIVOVAR today (HTTPError)",
-  "SESTKA: still shows Piatok 18.12.2026",
-  "UMAMI: no dishes found for Štvrtok",
+  "SESTKA: no dishes found for Piatok",
+  "FOOD GARDEN: no dishes found for Piatok",
+  "UMAMI: no dishes found for Piatok",
   "LUCA: no 'Obedové menu' category on the page"
  ]
 }
